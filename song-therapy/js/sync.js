@@ -1,6 +1,13 @@
 import { translateSyncError } from "./errors-ru.js";
 import { getSupabase, isCloudConfigured } from "./supabase-client.js";
-import { defaultState, migrateState, loadLocalState, saveLocalState, stateHasContent } from "./state.js";
+import {
+  defaultState,
+  migrateState,
+  loadLocalState,
+  saveLocalState,
+  stateHasContent,
+  localStateOwnedBy,
+} from "./state.js";
 
 let activeModuleId = "song-therapy";
 let saveTimer = null;
@@ -63,7 +70,7 @@ export async function pushCloudState(userId, state, moduleId = activeModuleId) {
   );
 
   if (error) throw error;
-  saveLocalState(payload, moduleId);
+  saveLocalState(payload, moduleId, userId);
   setStatus("saved");
 }
 
@@ -93,15 +100,15 @@ export async function loadRemoteState(userId) {
   setStatus("saving", "Загрузка…");
   try {
     const cloud = await fetchCloudState(userId);
-    const local = loadLocalState(activeModuleId);
+    const local = loadLocalState(activeModuleId, userId);
 
     if (cloud && stateHasContent(cloud)) {
-      saveLocalState(cloud, activeModuleId);
+      saveLocalState(cloud, activeModuleId, userId);
       setStatus("saved");
       return { state: cloud, source: "cloud" };
     }
 
-    if (stateHasContent(local)) {
+    if (stateHasContent(local) && localStateOwnedBy(local, userId)) {
       await pushCloudState(userId, local);
       setStatus("saved", "Импорт с устройства");
       return { state: local, source: "imported-local" };
@@ -123,6 +130,6 @@ export async function resetCloudState(userId) {
   if (isCloudConfigured() && userId) {
     await pushCloudState(userId, empty);
   }
-  saveLocalState(empty, activeModuleId);
+  saveLocalState(empty, activeModuleId, userId);
   return empty;
 }

@@ -136,7 +136,7 @@ function isAlreadyRegistered(data) {
   return data?.user?.identities?.length === 0;
 }
 
-export function bindAuthUI({ onEnterApp } = {}) {
+export function bindAuthUI({ onEnterApp, onSignOut } = {}) {
   const form = document.getElementById("auth-form");
   const emailInput = document.getElementById("auth-email");
   const passwordInput = document.getElementById("auth-password");
@@ -259,13 +259,17 @@ export function bindAuthUI({ onEnterApp } = {}) {
 
   btnLogout?.addEventListener("click", async () => {
     await signOut();
+    onSignOut?.();
     showAuth();
     notifyAuthListeners(null, "SIGNED_OUT");
   });
 
   onSessionChange((session, event) => {
     if (session) setScreenMode("app");
-    else if (event === "SIGNED_OUT") showAuth();
+    else if (event === "SIGNED_OUT") {
+      onSignOut?.();
+      showAuth();
+    }
   });
 
   if (currentSession) setScreenMode("app");
