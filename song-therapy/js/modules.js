@@ -52,7 +52,7 @@ export const MODULE_LIST = [
   {
     id: "fourteen-evenings",
     label: "14 вечеров",
-    description: "14 вечеров — мягкий доступ к болезненному воспоминанию о школьном буллинге.",
+    description: "14 вечеров — мягкий доступ к неприятному воспоминанию.",
     exportFilePrefix: "14-vecherov",
     exportTitle: "14 вечеров — экспорт",
     features: { themes: false, songs: false, songCompiler: false },
