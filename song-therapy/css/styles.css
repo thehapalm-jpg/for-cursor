@@ -1105,6 +1105,13 @@ body.module-fourteen-evenings .mobile-dock {
 .auth-lead {
   color: var(--text-muted);
   font-size: 0.9rem;
+  margin: 0 0 12px;
+}
+
+.auth-instructions {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
   margin: 0 0 20px;
 }
 
