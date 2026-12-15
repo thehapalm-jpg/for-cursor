@@ -2,7 +2,7 @@ import { initAuth, bindAuthUI, getSession, signOut } from "./auth.js";
 import { translateAuthError } from "./errors-ru.js";
 import { renderSongPanel, updateSongPreview } from "./song-compiler.js";
 import { initThemeGenerator } from "./theme-generator.js";
-import { getModulesForPicker, getActiveModule } from "./modules.js";
+import { getModulesForPicker, getActiveModule, getModuleFromUrl, MODULE_BY_ID } from "./modules.js";
 import {
   loadState,
   saveState,
@@ -73,9 +73,16 @@ const els = {
   appLayout: $(".app-layout"),
   programLead: $("#program-lead"),
   fieldsOptionalNote: $("#fields-optional-note"),
+  onboardingScreen: $("#onboarding-screen"),
+  onboardingTitle: $("#onboarding-title"),
+  onboardingBody: $("#onboarding-body"),
+  btnOnboardingStart: $("#btn-onboarding-start"),
+  btnAboutProgram: $("#btn-about-program"),
+  modulePickerHint: $(".module-picker-hint"),
 };
 
 let themeGeneratorReady = false;
+let onboardingReviewMode = false;
 
 function getQuickBodyDraft() {
   return state.quickDraft?.body ?? state.quickDraft?.song ?? "";
@@ -601,6 +608,7 @@ function applyModuleChrome() {
   if (els.btnExport) {
     els.btnExport.textContent = mod.exportButtonLabel || "Экспорт текста";
   }
+  els.btnAboutProgram?.toggleAttribute("hidden", !mod.onboarding);
 }
 
 function renderModulePickerList() {
@@ -619,14 +627,74 @@ function renderModulePickerList() {
 function showModulePicker() {
   renderModulePickerList();
   els.appShell?.setAttribute("hidden", "");
+  els.onboardingScreen?.setAttribute("hidden", "");
   els.modulePickerScreen?.removeAttribute("hidden");
+  if (els.modulePickerHint) {
+    els.modulePickerHint.hidden = Boolean(getModuleFromUrl());
+  }
+}
+
+function needsOnboarding() {
+  const mod = getActiveModule();
+  return Boolean(mod.onboarding) && !state.onboardingSeen;
+}
+
+function renderOnboardingContent(isReview) {
+  const mod = getActiveModule();
+  const data = mod.onboarding;
+  if (!data || !els.onboardingBody) return;
+
+  onboardingReviewMode = isReview;
+  if (els.onboardingTitle) els.onboardingTitle.textContent = data.title;
+  els.onboardingBody.innerHTML = "";
+
+  data.paragraphs.forEach((text) => {
+    const p = document.createElement("p");
+    p.textContent = text;
+    els.onboardingBody.appendChild(p);
+  });
+
+  const h2 = document.createElement("h2");
+  h2.textContent = data.stepsTitle;
+  els.onboardingBody.appendChild(h2);
+
+  const ol = document.createElement("ol");
+  data.steps.forEach((text) => {
+    const li = document.createElement("li");
+    li.textContent = text;
+    ol.appendChild(li);
+  });
+  els.onboardingBody.appendChild(ol);
+
+  if (els.btnOnboardingStart) {
+    els.btnOnboardingStart.textContent = isReview ? data.ctaAgain : data.ctaFirst;
+  }
+}
+
+function showOnboarding(isReview) {
+  renderOnboardingContent(isReview);
+  els.onboardingScreen?.removeAttribute("hidden");
+}
+
+function dismissOnboarding() {
+  els.onboardingScreen?.setAttribute("hidden", "");
+  if (!onboardingReviewMode) {
+    state.onboardingSeen = true;
+    persist();
+  }
+  els.appShell?.removeAttribute("hidden");
+  try {
+    render();
+  } catch (err) {
+    console.error(err);
+  }
 }
 
 async function openModule(moduleId) {
   configureModule(moduleId);
   setStoredModuleId(moduleId);
   els.modulePickerScreen?.setAttribute("hidden", "");
-  els.appShell?.removeAttribute("hidden");
+  els.onboardingScreen?.setAttribute("hidden", "");
   try {
     state = await loadState();
   } catch (err) {
@@ -637,6 +705,14 @@ async function openModule(moduleId) {
   closeSidePanels();
   stopTimer();
   stopStickyReminders();
+
+  if (needsOnboarding()) {
+    els.appShell?.setAttribute("hidden", "");
+    showOnboarding(false);
+    return;
+  }
+
+  els.appShell?.removeAttribute("hidden");
   try {
     render();
   } catch (err) {
@@ -644,6 +720,13 @@ async function openModule(moduleId) {
     alert("Не удалось открыть модуль — обнови страницу. Если повторится, напиши в поддержку.");
   }
 }
+
+els.btnOnboardingStart?.addEventListener("click", dismissOnboarding);
+
+els.btnAboutProgram?.addEventListener("click", () => {
+  els.appShell?.setAttribute("hidden", "");
+  showOnboarding(true);
+});
 
 els.btnChangeModule?.addEventListener("click", () => {
   persist();
@@ -738,8 +821,16 @@ els.btnReset.addEventListener("click", async () => {
   render();
 });
 
+function applyAuthLeadForLockedModule() {
+  const id = getModuleFromUrl();
+  if (!id || !MODULE_BY_ID[id]?.authLead) return;
+  const lead = document.querySelector("#auth-screen .auth-lead");
+  if (lead) lead.textContent = MODULE_BY_ID[id].authLead;
+}
+
 async function bootstrap() {
   setSyncUI(updateSyncStatus);
+  applyAuthLeadForLockedModule();
 
   try {
     await initAuth();

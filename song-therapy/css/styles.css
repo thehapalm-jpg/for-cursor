@@ -925,7 +925,8 @@ footer.note {
 
 #auth-screen[hidden],
 #app-shell[hidden],
-#module-picker-screen[hidden] {
+#module-picker-screen[hidden],
+#onboarding-screen[hidden] {
   display: none !important;
 }
 
@@ -1017,6 +1018,43 @@ footer.note {
   margin: 0 0 12px;
   font-size: 0.82rem;
   color: var(--accent);
+}
+
+.onboarding-card {
+  width: 100%;
+  max-width: 520px;
+  max-height: min(90vh, 720px);
+  overflow: auto;
+}
+
+.onboarding-body {
+  margin: 16px 0 20px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.onboarding-body p {
+  margin: 0 0 12px;
+}
+
+.onboarding-body h2 {
+  margin: 18px 0 8px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.onboarding-body ol {
+  margin: 0 0 12px;
+  padding-left: 1.2rem;
+}
+
+.onboarding-body li {
+  margin-bottom: 6px;
+}
+
+.onboarding-start-btn {
+  width: 100%;
 }
 
 .app-layout--single {

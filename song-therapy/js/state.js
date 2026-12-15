@@ -18,6 +18,7 @@ export function defaultState() {
     quickSessions: [],
     quickDraft: { mood: "", body: "" },
     songStanzas: [],
+    onboardingSeen: false,
   };
 }
 
@@ -31,6 +32,7 @@ export function migrateState(state, moduleId = storageModuleId) {
   if (!state.fields) state.fields = {};
   if (!state.completedDays) state.completedDays = [];
   if (!state.songStanzas) state.songStanzas = [];
+  if (state.onboardingSeen == null) state.onboardingSeen = false;
 
   state.quickSessions?.forEach((s) => {
     if (s.song != null && s.body == null) s.body = s.song;
