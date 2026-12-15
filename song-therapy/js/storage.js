@@ -17,8 +17,21 @@ import {
   formatSessionDate,
   exportAll,
 } from "./state.js";
-import { loadRemoteState, scheduleCloudSave, resetCloudState, setSyncStatusCallback } from "./sync.js";
+import {
+  loadRemoteState,
+  scheduleCloudSave,
+  resetCloudState,
+  setSyncStatusCallback,
+  setSyncModuleId,
+} from "./sync.js";
 import { isCloudConfigured } from "./supabase-client.js";
+import {
+  getActiveModule,
+  setActiveModule as setActiveModuleConfig,
+  getStoredModuleId,
+  setStoredModuleId,
+} from "./modules.js";
+import { setStateModuleId } from "./state.js";
 
 export {
   defaultState,
@@ -36,21 +49,35 @@ export function setSyncUI(callback) {
   setSyncStatusCallback(callback);
 }
 
+export function configureModule(moduleId) {
+  setActiveModuleConfig(moduleId);
+  setStateModuleId(moduleId);
+  setSyncModuleId(moduleId);
+}
+
+export { getStoredModuleId, setStoredModuleId };
+
 export async function loadState() {
   const userId = getUserId();
+  const moduleId = getActiveModule().id;
   if (isCloudConfigured() && userId) {
     const { state } = await loadRemoteState(userId);
     return state;
   }
-  return loadLocalState();
+  return loadLocalState(moduleId);
 }
 
 export function saveState(state) {
-  saveLocalState(state);
+  const moduleId = getActiveModule().id;
+  saveLocalState(state, moduleId);
   const userId = getUserId();
   if (isCloudConfigured() && userId) {
     scheduleCloudSave(userId, state);
   }
+}
+
+export function exportState(state) {
+  return exportAll(state, getActiveModule());
 }
 
 export async function resetState() {

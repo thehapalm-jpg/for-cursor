@@ -1,5 +1,11 @@
-import { LOCAL_LEGACY_KEY, LOCAL_STORAGE_KEY } from "./constants.js";
+import { getLocalStorageKey, LOCAL_LEGACY_KEY } from "./constants.js";
 import { formatCompiledSongs } from "./song-compiler.js";
+
+let storageModuleId = "song-therapy";
+
+export function setStateModuleId(moduleId) {
+  storageModuleId = moduleId;
+}
 
 export function defaultState() {
   return {
@@ -15,12 +21,16 @@ export function defaultState() {
   };
 }
 
-export function migrateState(state) {
+export function migrateState(state, moduleId = storageModuleId) {
   if (!state.quickSessions) state.quickSessions = [];
   if (!state.quickDraft) state.quickDraft = { mood: "", song: "" };
   if (!state.fields) state.fields = {};
   if (!state.completedDays) state.completedDays = [];
   if (!state.songStanzas) state.songStanzas = [];
+
+  if (moduleId !== "song-therapy") {
+    return state;
+  }
 
   const oldMood = state.fields?.["d0_write_mood"] ?? "";
   const oldSong = state.fields?.["d0_write_song"] ?? "";
@@ -42,30 +52,46 @@ export function migrateState(state) {
   return state;
 }
 
-export function loadLocalState() {
+export function loadLocalState(moduleId = storageModuleId) {
+  const storageKey = getLocalStorageKey(moduleId);
   try {
-    const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+    const raw = localStorage.getItem(storageKey);
     if (!raw) {
-      const legacy = localStorage.getItem(LOCAL_LEGACY_KEY);
-      if (legacy) {
-        const parsed = migrateState({
-          ...defaultState(),
-          ...JSON.parse(legacy),
-          fields: JSON.parse(legacy).fields || {},
-        });
-        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(parsed));
-        return parsed;
+      if (moduleId === "song-therapy") {
+        const legacy = localStorage.getItem(LOCAL_LEGACY_KEY);
+        if (legacy) {
+          const parsed = migrateState(
+            {
+              ...defaultState(),
+              ...JSON.parse(legacy),
+              fields: JSON.parse(legacy).fields || {},
+            },
+            moduleId
+          );
+          localStorage.setItem(storageKey, JSON.stringify(parsed));
+          return parsed;
+        }
+        const legacyV2 = localStorage.getItem("song-therapy-v2");
+        if (legacyV2) {
+          const parsed = migrateState(
+            { ...defaultState(), ...JSON.parse(legacyV2), fields: JSON.parse(legacyV2).fields || {} },
+            moduleId
+          );
+          localStorage.setItem(storageKey, JSON.stringify(parsed));
+          return parsed;
+        }
       }
       return defaultState();
     }
-    return migrateState({ ...defaultState(), ...JSON.parse(raw), fields: JSON.parse(raw).fields || {} });
+    const parsed = JSON.parse(raw);
+    return migrateState({ ...defaultState(), ...parsed, fields: parsed.fields || {} }, moduleId);
   } catch {
     return defaultState();
   }
 }
 
-export function saveLocalState(state) {
-  localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(state));
+export function saveLocalState(state, moduleId = storageModuleId) {
+  localStorage.setItem(getLocalStorageKey(moduleId), JSON.stringify(state));
 }
 
 export function stateHasContent(state) {
@@ -140,9 +166,12 @@ export function formatSessionDate(iso) {
   }
 }
 
-export function exportAll(state) {
+export function exportAll(state, moduleMeta) {
+  const quickLabel = moduleMeta?.quickButtonLabel ?? "Быстрый вход";
+  const sessionFallback = moduleMeta?.quickSessionSongLabel ?? "(без текста)";
+
   const lines = [
-    "=== Песни и терапия — экспорт ===",
+    `=== ${moduleMeta?.exportTitle ?? "Экспорт"} ===`,
     `Дата экспорта: ${new Date().toLocaleString("ru-RU")}`,
     `День программы: ${state.currentDay}`,
     `Завершённые дни: ${state.completedDays.join(", ") || "—"}`,
@@ -150,11 +179,11 @@ export function exportAll(state) {
   ];
 
   if (state.quickSessions?.length) {
-    lines.push("=== Быстрый вход — сохранённые сессии ===");
+    lines.push(`=== ${quickLabel} — сохранённые сессии ===`);
     state.quickSessions.forEach((s, i) => {
       lines.push(`--- Сессия ${state.quickSessions.length - i} · ${formatSessionDate(s.savedAt)} ---`);
       if (s.mood) lines.push(`Настроение: ${s.mood}`);
-      lines.push(s.song || "(без текста песни)");
+      lines.push(s.song || sessionFallback);
       lines.push("");
     });
   }
@@ -162,13 +191,13 @@ export function exportAll(state) {
   const draftMood = state.quickDraft?.mood?.trim();
   const draftSong = state.quickDraft?.song?.trim();
   if (draftMood || draftSong) {
-    lines.push("=== Быстрый вход — текущий черновик (не сохранён) ===");
+    lines.push(`=== ${quickLabel} — текущий черновик (не сохранён) ===`);
     if (draftMood) lines.push(`Настроение: ${draftMood}`);
     lines.push(draftSong || "");
     lines.push("");
   }
 
-  if (state.songStanzas?.length) {
+  if (moduleMeta?.features?.songCompiler && state.songStanzas?.length) {
     lines.push("=== Сборка песен ===");
     lines.push(formatCompiledSongs(state.songStanzas));
     lines.push("");

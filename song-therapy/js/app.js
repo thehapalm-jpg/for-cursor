@@ -1,8 +1,8 @@
-import { DAYS, QUICK_MODE, WRITE_REMINDERS } from "./program.js";
-import { initAuth, bindAuthUI, getSession } from "./auth.js";
+import { initAuth, bindAuthUI, getSession, signOut } from "./auth.js";
 import { translateAuthError } from "./errors-ru.js";
 import { renderSongPanel, updateSongPreview } from "./song-compiler.js";
 import { initThemeGenerator } from "./theme-generator.js";
+import { MODULE_LIST, getActiveModule } from "./modules.js";
 import {
   loadState,
   saveState,
@@ -12,11 +12,14 @@ import {
   setFieldValue,
   getCheckboxValues,
   setCheckboxValues,
-  exportAll,
+  exportState,
   defaultState,
   saveQuickSession,
   formatSessionDate,
   deleteQuickSession,
+  configureModule,
+  getStoredModuleId,
+  setStoredModuleId,
 } from "./storage.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -60,6 +63,12 @@ const els = {
   btnToggleThemes: $("#btn-toggle-themes"),
   mobileBtnThemes: $("#mobile-btn-themes"),
   mobileBtnSongs: $("#mobile-btn-songs"),
+  modulePickerScreen: $("#module-picker-screen"),
+  modulePickerList: $("#module-picker-list"),
+  btnModulePickerLogout: $("#btn-module-picker-logout"),
+  btnChangeModule: $("#btn-change-module"),
+  moduleActiveLabel: $("#module-active-label"),
+  appShell: $("#app-shell"),
 };
 
 function updateMobileDockState() {
@@ -119,7 +128,8 @@ function updateSyncStatus(status, detail = "") {
 }
 
 function getActiveProgram() {
-  return state.mode === "quick" ? QUICK_MODE : DAYS.find((d) => d.day === state.currentDay);
+  const mod = getActiveModule();
+  return state.mode === "quick" ? mod.quickMode : mod.days.find((d) => d.day === state.currentDay);
 }
 
 function getPhases() {
@@ -143,7 +153,7 @@ function persist() {
 
 function renderDayPicker() {
   els.dayPicker.innerHTML = "";
-  DAYS.forEach((d) => {
+  getActiveModule().days.forEach((d) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "day-pill";
@@ -196,6 +206,7 @@ function renderTheses(theses) {
 function renderQuickHistory() {
   if (!els.quickPanel) return;
   els.quickPanel.innerHTML = "";
+  const mod = getActiveModule();
 
   const inWritePhase = state.mode === "quick" && getCurrentPhase()?.id === "write";
   if (!inWritePhase) {
@@ -207,13 +218,13 @@ function renderQuickHistory() {
 
   const header = document.createElement("div");
   header.className = "quick-panel-header";
-  header.innerHTML = `<h3>Сохранённые сессии</h3><p>Новое поле ниже — всегда пустое. Старое не трогай.</p>`;
+  header.innerHTML = `<h3>${mod.quickPanelHeader}</h3><p>Новое поле ниже — всегда пустое. Старое не трогай.</p>`;
   els.quickPanel.appendChild(header);
 
   if (!state.quickSessions.length) {
     const empty = document.createElement("p");
     empty.className = "quick-empty";
-    empty.textContent = "Пока нет сохранённых сессий — после песни нажми «Сохранить сессию».";
+    empty.textContent = mod.quickPanelNoSessions;
     els.quickPanel.appendChild(empty);
   } else {
     const list = document.createElement("div");
@@ -260,11 +271,11 @@ function renderQuickHistory() {
   const btnSave = document.createElement("button");
   btnSave.type = "button";
   btnSave.className = "btn-save-session";
-  btnSave.textContent = "Сохранить сессию и начать новую";
+  btnSave.textContent = mod.quickSaveButton;
   btnSave.addEventListener("click", () => {
     const saved = saveQuickSession(state);
     if (!saved) {
-      alert("Напиши хотя бы слово настроения или строку песни — тогда сохраним.");
+      alert(mod.quickSessionEmptyHint);
       return;
     }
     persist();
@@ -367,18 +378,20 @@ function renderFields(phase) {
   if (isQuickWrite) {
     const note = document.createElement("p");
     note.className = "quick-draft-note";
-    note.textContent = "Черновик внизу — только для сегодня. Нажми «Сохранить сессию», чтобы убрать в архив и очистить поля.";
+    note.textContent = getActiveModule().quickDraftNote;
     els.fields.appendChild(note);
   }
 }
 
 function isWritePhase(phase) {
-  return phase.id === "write" || phase.id === "touch" || phase.id === "one" || phase.id === "secret";
+  if (!phase) return false;
+  return ["write", "touch", "one", "secret"].includes(phase.id);
 }
 
 function startStickyReminders(phase) {
   stopStickyReminders();
-  const list = phase.theses?.length ? phase.theses : WRITE_REMINDERS;
+  const fallback = getActiveModule().writeReminders;
+  const list = phase.theses?.length ? phase.theses : fallback;
   reminderIndex = 0;
   els.stickyText.textContent = list[0];
   els.stickyReminders.hidden = false;
@@ -438,8 +451,12 @@ function render() {
   const phases = getPhases();
   const phase = phases[state.phaseIndex];
 
+  const mod = getActiveModule();
+  if (els.moduleActiveLabel) els.moduleActiveLabel.textContent = mod.label;
+  if (els.btnCompleteDay) els.btnCompleteDay.textContent = mod.completeDayLabel;
+
   if (state.mode === "quick") {
-    els.dayBadge.textContent = "Быстрый вход";
+    els.dayBadge.textContent = mod.quickModeBadge;
     const n = state.quickSessions?.length ?? 0;
     els.progressText.textContent = `Сохранено сессий: ${n}. Поля ниже — новый черновик.`;
   } else {
@@ -483,6 +500,7 @@ function render() {
 }
 
 function renderSongCompiler() {
+  if (!getActiveModule().features.songCompiler) return;
   renderSongPanel(els.songPanel, state, {
     getStanzas: () => state.songStanzas,
     onChange: (songStanzas, options = { fullRender: true }) => {
@@ -502,7 +520,74 @@ els.btnToggleThemes?.addEventListener("click", toggleThemePanel);
 els.mobileBtnThemes?.addEventListener("click", toggleThemePanel);
 els.mobileBtnSongs?.addEventListener("click", toggleSongPanel);
 
-initThemeGenerator(els.themePanel);
+if (els.themePanel) initThemeGenerator(els.themePanel);
+
+function applyModuleChrome() {
+  const mod = getActiveModule();
+  document.body.className = `module-${mod.id}`;
+
+  const showSongTools = mod.features.songs;
+  els.btnToggleThemes?.toggleAttribute("hidden", !mod.features.themes);
+  els.btnToggleSongs?.toggleAttribute("hidden", !showSongTools);
+  els.mobileBtnThemes?.toggleAttribute("hidden", !mod.features.themes);
+  els.mobileBtnSongs?.toggleAttribute("hidden", !showSongTools);
+  document.querySelector(".mobile-dock")?.toggleAttribute("hidden", !showSongTools);
+
+  if (els.btnQuick) {
+    els.btnQuick.textContent = mod.quickButtonLabel;
+    els.btnQuick.title = mod.quickButtonTitle;
+  }
+}
+
+function renderModulePickerList() {
+  if (!els.modulePickerList) return;
+  els.modulePickerList.innerHTML = "";
+  MODULE_LIST.forEach((mod) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "module-picker-option";
+    btn.innerHTML = `<strong>${mod.label}</strong><span>${mod.description}</span>`;
+    btn.addEventListener("click", () => openModule(mod.id));
+    els.modulePickerList.appendChild(btn);
+  });
+}
+
+function showModulePicker() {
+  renderModulePickerList();
+  els.appShell?.setAttribute("hidden", "");
+  els.modulePickerScreen?.removeAttribute("hidden");
+}
+
+async function openModule(moduleId) {
+  configureModule(moduleId);
+  setStoredModuleId(moduleId);
+  try {
+    state = await loadState();
+  } catch (err) {
+    console.error(err);
+    state = defaultState();
+  }
+  els.modulePickerScreen?.setAttribute("hidden", "");
+  els.appShell?.removeAttribute("hidden");
+  applyModuleChrome();
+  closeSidePanels();
+  stopTimer();
+  stopStickyReminders();
+  render();
+}
+
+els.btnChangeModule?.addEventListener("click", () => {
+  persist();
+  stopTimer();
+  stopStickyReminders();
+  showModulePicker();
+});
+
+els.btnModulePickerLogout?.addEventListener("click", async () => {
+  await signOut();
+  setStoredModuleId(null);
+  els.modulePickerScreen?.setAttribute("hidden", "");
+});
 
 function goNextPhase() {
   const phases = getPhases();
@@ -566,11 +651,12 @@ els.btnQuick.addEventListener("click", () => {
 });
 
 els.btnExport.addEventListener("click", () => {
-  const text = exportAll(state);
+  const mod = getActiveModule();
+  const text = exportState(state);
   const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = `song-therapy-${new Date().toISOString().slice(0, 10)}.txt`;
+  a.download = `${mod.exportFilePrefix}-${new Date().toISOString().slice(0, 10)}.txt`;
   a.click();
   URL.revokeObjectURL(a.href);
 });
@@ -597,16 +683,21 @@ async function bootstrap() {
   }
 
   async function enterApp() {
-    try {
-      state = await loadState();
-    } catch (err) {
-      console.error(err);
-      state = defaultState();
+    const moduleId = getStoredModuleId();
+    if (!moduleId) {
+      els.appShell?.setAttribute("hidden", "");
+      showModulePicker();
+      return;
     }
-    render();
+    await openModule(moduleId);
   }
 
   bindAuthUI({ onEnterApp: enterApp });
+
+  document.getElementById("btn-logout")?.addEventListener("click", () => {
+    setStoredModuleId(null);
+    els.modulePickerScreen?.setAttribute("hidden", "");
+  });
 
   if (getSession()) {
     await enterApp();
