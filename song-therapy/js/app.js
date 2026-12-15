@@ -71,6 +71,8 @@ const els = {
   moduleActiveLabel: $("#module-active-label"),
   appShell: $("#app-shell"),
   appLayout: $(".app-layout"),
+  programLead: $("#program-lead"),
+  fieldsOptionalNote: $("#fields-optional-note"),
 };
 
 let themeGeneratorReady = false;
@@ -314,7 +316,9 @@ function renderFields(phase) {
     wrap.className = "field";
 
     const label = document.createElement("label");
-    label.textContent = field.label;
+    const optionalTag =
+      getActiveModule().id === "fourteen-evenings" && field.type !== "checkboxes" ? " (необязательно)" : "";
+    label.textContent = `${field.label}${optionalTag}`;
     wrap.appendChild(label);
 
     if (field.type === "checkboxes") {
@@ -492,6 +496,23 @@ function render() {
   els.dayTitle.textContent = program.title;
   els.dayGoal.textContent = program.goal;
 
+  if (els.programLead) {
+    const lead = mod.programLead?.trim();
+    if (lead && state.mode === "program") {
+      els.programLead.textContent = lead;
+      els.programLead.hidden = false;
+    } else {
+      els.programLead.hidden = true;
+    }
+  }
+
+  if (els.fieldsOptionalNote) {
+    const note = mod.fieldsOptionalNote?.trim();
+    const showNote = note && phase.fields?.length > 0;
+    els.fieldsOptionalNote.textContent = showNote ? note : "";
+    els.fieldsOptionalNote.hidden = !showNote;
+  }
+
   renderDayPicker();
   renderPhaseNav();
 
@@ -576,6 +597,9 @@ function applyModuleChrome() {
   if (els.btnQuick) {
     els.btnQuick.textContent = mod.quickButtonLabel;
     els.btnQuick.title = mod.quickButtonTitle;
+  }
+  if (els.btnExport) {
+    els.btnExport.textContent = mod.exportButtonLabel || "Экспорт текста";
   }
 }
 
