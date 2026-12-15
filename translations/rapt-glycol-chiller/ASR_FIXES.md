@@ -28,7 +28,7 @@ no cue is empty.
 | Brew Built | **BrewBuilt** |
 | STC 1000 | **STC-1000** |
 | Inkbird Inkbird | Inkbird |
-| drive brake joint techs | **dry break Duotights** |
+| drive brake joint techs | **dry break JoinTechs** (фитинги JoinTech, как в описании ролика) |
 | elbow hose relief | elbow hose support (фиксатор изгиба шланга) |
 | benefit of the glycol chiller is the interconnectivity (578–579) | glycol **controller** |
 | let the glycol controller chill this fermenter (610–611) | glycol **chiller** |
@@ -56,7 +56,7 @@ no cue is empty.
 | return line / output line | обратная линия / линия подачи |
 | pressurized line | линия под давлением |
 | quick connectors | быстроразъёмы |
-| dry break Duotights | Duotight с запорным клапаном |
+| dry break JoinTechs | JoinTech с запорным клапаном |
 | barbs | штуцеры |
 | hose clamps | хомуты |
 | Y piece | тройник |
@@ -89,7 +89,7 @@ no cue is empty.
 | 1.020 | 1,020 |
 
 Brands and models stay in English: KegLand, RAPT, RAPT Brew, RAPT Pill, All Rounder, BrewBuilt,
-Duotight, EasyDens, STC-1000, Inkbird, G20, G40, Warming Wizard, Black Magic,
+JoinTech, EasyDens, STC-1000, Inkbird, G20, G40, Warming Wizard, Black Magic,
 KegLand Homebrew Community Group. Device name «RAPT Chiller» stays in English.
 
 App buttons in «ёлочках»: «Гликолевый охладитель», «Добавить устройство», «ОК», «Применить»;

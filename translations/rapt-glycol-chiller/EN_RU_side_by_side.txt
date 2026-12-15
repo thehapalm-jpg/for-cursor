@@ -1703,8 +1703,8 @@ EN: I must say, since we moved over to all
 RU: Скажу честно: с тех пор как мы перешли
 
 427  00:14:35,320 --> 00:14:37,160
-EN: the dry break Duotights, these are
-RU: на Duotight с запорным клапаном,
+EN: the dry break JoinTechs, these are
+RU: на JoinTech с запорным клапаном,
 
 428  00:14:37,160 --> 00:14:40,959
 EN: an absolute joy to use cuz historically,
