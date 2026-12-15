@@ -20,7 +20,19 @@ export function defaultState() {
     songStanzas: [],
     onboardingSeen: false,
     _moduleId: null,
+    _ownerUserId: null,
   };
+}
+
+export function localStateOwnedBy(state, userId) {
+  if (!stateHasContent(state)) return true;
+  if (!userId) return true;
+  return state._ownerUserId === userId;
+}
+
+function stampStateOwner(state, userId) {
+  if (userId) state._ownerUserId = userId;
+  return state;
 }
 
 function isLikelySongDataInEvenings(state) {
@@ -100,46 +112,61 @@ export function migrateState(state, moduleId = storageModuleId) {
   return state;
 }
 
-export function loadLocalState(moduleId = storageModuleId) {
-  const storageKey = getLocalStorageKey(moduleId);
+function readAndMigrateStoredJson(raw, moduleId, userId) {
+  const parsed = migrateState(
+    { ...defaultState(), ...JSON.parse(raw), fields: JSON.parse(raw).fields || {} },
+    moduleId
+  );
+  if (userId && parsed._ownerUserId && parsed._ownerUserId !== userId) {
+    return defaultState();
+  }
+  return parsed;
+}
+
+export function loadLocalState(moduleId = storageModuleId, userId = null) {
+  const storageKey = getLocalStorageKey(moduleId, userId);
   try {
     const raw = localStorage.getItem(storageKey);
-    if (!raw) {
+    if (raw) {
+      return readAndMigrateStoredJson(raw, moduleId, userId);
+    }
+
+    if (!userId) {
       if (moduleId === "song-therapy") {
         const legacy = localStorage.getItem(LOCAL_LEGACY_KEY);
         if (legacy) {
-          const parsed = migrateState(
-            {
-              ...defaultState(),
-              ...JSON.parse(legacy),
-              fields: JSON.parse(legacy).fields || {},
-            },
-            moduleId
-          );
+          const parsed = readAndMigrateStoredJson(legacy, moduleId, null);
           localStorage.setItem(storageKey, JSON.stringify(parsed));
           return parsed;
         }
         const legacyV2 = localStorage.getItem("song-therapy-v2");
         if (legacyV2) {
-          const parsed = migrateState(
-            { ...defaultState(), ...JSON.parse(legacyV2), fields: JSON.parse(legacyV2).fields || {} },
-            moduleId
-          );
+          const parsed = readAndMigrateStoredJson(legacyV2, moduleId, null);
           localStorage.setItem(storageKey, JSON.stringify(parsed));
           return parsed;
         }
       }
       return defaultState();
     }
-    const parsed = JSON.parse(raw);
-    return migrateState({ ...defaultState(), ...parsed, fields: parsed.fields || {} }, moduleId);
+
+    const legacyShared = localStorage.getItem(getLocalStorageKey(moduleId));
+    if (legacyShared) {
+      const parsed = readAndMigrateStoredJson(legacyShared, moduleId, userId);
+      if (localStateOwnedBy(parsed, userId)) {
+        saveLocalState(parsed, moduleId, userId);
+        return parsed;
+      }
+    }
+
+    return defaultState();
   } catch {
     return defaultState();
   }
 }
 
-export function saveLocalState(state, moduleId = storageModuleId) {
-  localStorage.setItem(getLocalStorageKey(moduleId), JSON.stringify(state));
+export function saveLocalState(state, moduleId = storageModuleId, userId = null) {
+  const toSave = stampStateOwner({ ...state }, userId);
+  localStorage.setItem(getLocalStorageKey(moduleId, userId), JSON.stringify(toSave));
 }
 
 export function stateHasContent(state) {

@@ -22,6 +22,7 @@ import {
   flushActiveModuleState,
   getStoredModuleId,
   setStoredModuleId,
+  onUserSignedOut,
 } from "./storage.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -750,10 +751,18 @@ els.btnChangeModule?.addEventListener("click", async () => {
   showModulePicker();
 });
 
-els.btnModulePickerLogout?.addEventListener("click", async () => {
-  await signOut();
+function clearStateAfterLogout() {
+  onUserSignedOut();
+  state = defaultState();
   setStoredModuleId(null);
   els.modulePickerScreen?.setAttribute("hidden", "");
+  els.onboardingScreen?.setAttribute("hidden", "");
+  els.appShell?.setAttribute("hidden", "");
+}
+
+els.btnModulePickerLogout?.addEventListener("click", async () => {
+  await signOut();
+  clearStateAfterLogout();
 });
 
 function goNextPhase() {
@@ -867,12 +876,7 @@ async function bootstrap() {
     await openModule(moduleId);
   }
 
-  bindAuthUI({ onEnterApp: enterApp });
-
-  document.getElementById("btn-logout")?.addEventListener("click", () => {
-    setStoredModuleId(null);
-    els.modulePickerScreen?.setAttribute("hidden", "");
-  });
+  bindAuthUI({ onEnterApp: enterApp, onSignOut: clearStateAfterLogout });
 
   if (getSession()) {
     await enterApp();

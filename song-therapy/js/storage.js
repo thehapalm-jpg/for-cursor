@@ -69,7 +69,7 @@ export async function loadState() {
     const { state } = await loadRemoteState(userId);
     return state;
   }
-  return loadLocalState(moduleId);
+  return loadLocalState(moduleId, userId);
 }
 
 export async function flushActiveModuleState(state) {
@@ -78,14 +78,14 @@ export async function flushActiveModuleState(state) {
   if (isCloudConfigured() && userId) {
     await flushCloudSave(userId, state, moduleId);
   } else {
-    saveLocalState(state, moduleId);
+    saveLocalState(state, moduleId, userId);
   }
 }
 
 export function saveState(state) {
   const moduleId = getActiveModule().id;
-  saveLocalState(state, moduleId);
   const userId = getUserId();
+  saveLocalState(state, moduleId, userId);
   if (isCloudConfigured() && userId) {
     scheduleCloudSave(userId, state, moduleId);
   }
@@ -102,4 +102,9 @@ export async function resetState() {
 
 export function canUseCloud() {
   return isCloudConfigured();
+}
+
+/** После выхода — не оставлять в памяти данные предыдущего аккаунта. */
+export function onUserSignedOut() {
+  cancelPendingCloudSave();
 }
