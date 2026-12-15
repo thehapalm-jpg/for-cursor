@@ -39,6 +39,7 @@ const els = {
   dayGoal: $("#day-goal"),
   phaseNav: $("#phase-nav"),
   phaseName: $("#phase-name"),
+  phaseSubtitle: $("#phase-subtitle"),
   phaseHint: $("#phase-hint"),
   theses: $("#theses"),
   timerDisplay: $("#timer-display"),
@@ -525,6 +526,15 @@ function render() {
   renderPhaseNav();
 
   els.phaseName.textContent = phase.name;
+  if (els.phaseSubtitle) {
+    const sub = phase.subtitle?.trim();
+    if (sub) {
+      els.phaseSubtitle.textContent = sub;
+      els.phaseSubtitle.hidden = false;
+    } else {
+      els.phaseSubtitle.hidden = true;
+    }
+  }
   els.phaseHint.textContent = phase.hint;
   renderTheses(phase.theses || []);
   renderFields(phase);

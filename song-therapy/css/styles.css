@@ -1020,6 +1020,13 @@ footer.note {
   color: var(--accent);
 }
 
+.phase-subtitle {
+  margin: 4px 0 8px;
+  font-size: 0.86rem;
+  color: var(--accent);
+  line-height: 1.4;
+}
+
 .onboarding-card {
   width: 100%;
   max-width: 520px;
