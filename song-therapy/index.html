@@ -34,6 +34,14 @@
       </div>
     </div>
 
+    <div id="onboarding-screen" class="module-picker-screen" hidden>
+      <div class="onboarding-card auth-card">
+        <h1 id="onboarding-title"></h1>
+        <div id="onboarding-body" class="onboarding-body"></div>
+        <button type="button" id="btn-onboarding-start" class="btn-primary onboarding-start-btn"></button>
+      </div>
+    </div>
+
     <div id="module-picker-screen" class="module-picker-screen" hidden>
       <div class="module-picker-card auth-card">
         <h1>Выбери упражнение</h1>
@@ -54,6 +62,7 @@
         <p class="progress-line" id="progress-text"></p>
         <div class="toolbar">
           <span id="sync-status" class="sync-status" title="Синхронизация">●</span>
+          <button type="button" id="btn-about-program" class="btn-secondary" hidden>О программе</button>
           <button type="button" id="btn-change-module" class="btn-secondary">Другое упражнение</button>
           <button type="button" id="btn-quick" title="Якорь + песня без полного дня">Быстрый вход</button>
           <button type="button" id="btn-toggle-themes" class="btn-toggle-themes">Темы</button>
