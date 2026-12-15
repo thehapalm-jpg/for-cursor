@@ -1,0 +1,2967 @@
+1  00:00:00,000 --> 00:00:01,320
+EN: Hey guys, KegLand here, and we're
+RU: Всем привет, это KegLand. Сегодня
+
+2  00:00:01,320 --> 00:00:03,000
+EN: talking about a new RAPT Bluetooth
+RU: поговорим про новый гликолевый охладитель RAPT
+
+3  00:00:03,000 --> 00:00:04,280
+EN: glycol chiller. We're going to unbox
+RU: с Bluetooth. Мы его распакуем,
+
+4  00:00:04,280 --> 00:00:05,360
+EN: this one. I'm going to show you how to
+RU: и я покажу, как его настроить.
+
+5  00:00:05,360 --> 00:00:07,480
+EN: set it up. But really, the reason why
+RU: Но на самом деле такой охладитель
+
+6  00:00:07,480 --> 00:00:09,160
+EN: you would install one of these is
+RU: ставят прежде всего
+
+7  00:00:09,160 --> 00:00:10,440
+EN: because you want the RAPT
+RU: ради функций RAPT.
+
+8  00:00:10,440 --> 00:00:12,440
+EN: functionality. Maybe you want to get the
+RU: Например, если вы хотите взять
+
+9  00:00:12,440 --> 00:00:14,320
+EN: RAPT glycol controller, a new product I'm
+RU: гликолевый контроллер RAPT — это новинка,
+
+10  00:00:14,320 --> 00:00:16,200
+EN: going to show in this video as well, and
+RU: её я тоже покажу в этом видео, —
+
+11  00:00:16,200 --> 00:00:17,760
+EN: you've got a small setup. Let's say
+RU: и у вас небольшая пивоварня. Скажем,
+
+12  00:00:17,760 --> 00:00:20,000
+EN: you've got like one, two, or maybe even
+RU: у вас один, два или даже
+
+13  00:00:20,000 --> 00:00:21,520
+EN: three or four fermenters if they're
+RU: три-четыре ферментера,
+
+14  00:00:21,520 --> 00:00:24,280
+EN: really well insulated. However, most
+RU: если они хорошо утеплены. Но большинство
+
+15  00:00:24,280 --> 00:00:26,160
+EN: fermenters with just neoprene jackets
+RU: ферментеров в простых неопреновых термочехлах
+
+16  00:00:26,160 --> 00:00:27,510
+EN: we'd only recommend two
+RU: мы советуем подключать максимум по два
+
+17  00:00:27,510 --> 00:00:27,560
+EN: in most instances
+RU: в большинстве случаев
+
+18  00:00:27,560 --> 00:00:29,920
+EN: to run off this unit.
+RU: к одному охладителю.
+
+19  00:00:29,920 --> 00:00:32,000
+EN: It's got a 400 W cooling capacity, so
+RU: Охлаждающая мощность — 400 Вт,
+
+20  00:00:32,000 --> 00:00:33,920
+EN: that's still fairly good given how
+RU: это весьма неплохо, учитывая,
+
+21  00:00:33,920 --> 00:00:36,040
+EN: compact it is. This is by far
+RU: какой он компактный.
+
+22  00:00:36,040 --> 00:00:38,240
+EN: our most compact glycol chiller we've
+RU: Это наш самый компактный охладитель
+
+23  00:00:38,240 --> 00:00:38,645
+EN: ever
+RU: из всех,
+
+24  00:00:38,645 --> 00:00:38,680
+EN: made.
+RU: что мы делали.
+
+25  00:00:38,680 --> 00:00:40,720
+EN: Look, I'm sure a lot of people end
+RU: Уверен, многие найдут
+
+26  00:00:40,720 --> 00:00:41,840
+EN: up using these in a lot of other
+RU: ему и другое применение.
+
+27  00:00:41,840 --> 00:00:44,120
+EN: instances. Some people are cooling down
+RU: Кто-то охлаждает
+
+28  00:00:44,120 --> 00:00:46,600
+EN: you know, PCs or using them to make
+RU: компьютеры, кто-то делает
+
+29  00:00:46,600 --> 00:00:48,520
+EN: like ice baths and stuff like that, and
+RU: ледяные ванны и тому подобное,
+
+30  00:00:48,520 --> 00:00:50,400
+EN: you know, that will also work, too. But
+RU: и это тоже сработает.
+
+31  00:00:50,400 --> 00:00:52,320
+EN: this particular video is how to set it
+RU: А в этом видео я покажу, как подключить
+
+32  00:00:52,320 --> 00:00:54,240
+EN: up with your beer fermenter and get the
+RU: его к пивному ферментеру и выжать
+
+33  00:00:54,240 --> 00:00:56,720
+EN: absolute most out of it. Anyway, let's
+RU: из него максимум. Итак,
+
+34  00:00:56,720 --> 00:00:58,600
+EN: get stuck into it. Now it comes pretty
+RU: приступим. Охладитель приходит
+
+35  00:00:58,600 --> 00:01:00,760
+EN: well packaged in the box. Bearing in
+RU: в хорошей упаковке. Обратите внимание
+
+36  00:01:00,760 --> 00:01:02,480
+EN: mind it says this way up, and that's
+RU: на надпись «Верх». Дело в том,
+
+37  00:01:02,480 --> 00:01:04,559
+EN: because it's a refrigeration device. And
+RU: что это холодильное оборудование.
+
+38  00:01:04,559 --> 00:01:06,200
+EN: like all refrigeration devices, we want
+RU: И, как в любом холодильном оборудовании,
+
+39  00:01:06,200 --> 00:01:09,080
+EN: to make sure we don't have oil migrate
+RU: важно, чтобы масло не перетекало
+
+40  00:01:09,080 --> 00:01:11,720
+EN: from the compressor to places inside the
+RU: из компрессора туда,
+
+41  00:01:11,720 --> 00:01:13,520
+EN: refrigeration system where it's not
+RU: где его быть не должно.
+
+42  00:01:13,520 --> 00:01:16,000
+EN: meant to be. So if for any reason you
+RU: Так что если вы по какой-то причине
+
+43  00:01:16,000 --> 00:01:18,120
+EN: did turn it on its side or whatever,
+RU: положили его на бок,
+
+44  00:01:18,120 --> 00:01:19,560
+EN: you've then got to stand it up, make
+RU: поставьте его вертикально
+
+45  00:01:19,560 --> 00:01:21,720
+EN: sure it stands up for 24 hours before
+RU: и дайте постоять 24 часа,
+
+46  00:01:21,720 --> 00:01:23,560
+EN: you plug in the power and get that
+RU: прежде чем включать в сеть
+
+47  00:01:23,560 --> 00:01:25,680
+EN: compressor turned on.
+RU: и запускать компрессор.
+
+48  00:01:25,680 --> 00:01:26,920
+EN: All right, so now I've got all the
+RU: Итак, я снял
+
+49  00:01:26,920 --> 00:01:29,680
+EN: packaging taken off. What I can do is
+RU: всю упаковку. Теперь
+
+50  00:01:29,680 --> 00:01:31,240
+EN: open this unit up, and you'll see the
+RU: открываем охладитель, и внутри
+
+51  00:01:31,240 --> 00:01:33,440
+EN: fittings are inside. So we don't put the
+RU: лежат фитинги. Мы не ставим
+
+52  00:01:33,440 --> 00:01:35,560
+EN: fittings on in the box cuz they stick
+RU: их заранее: они торчат
+
+53  00:01:35,560 --> 00:01:37,160
+EN: out the top. We're worried about them
+RU: сверху, и их могут
+
+54  00:01:37,160 --> 00:01:39,080
+EN: getting damaged and knocked in transit.
+RU: повредить при перевозке.
+
+55  00:01:39,080 --> 00:01:41,840
+EN: So you find all of these in a bag inside
+RU: Всё это лежит в пакете
+
+56  00:01:41,840 --> 00:01:43,640
+EN: the unit. What I've got is a brushless
+RU: внутри. Здесь
+
+57  00:01:43,640 --> 00:01:46,840
+EN: 12 V pump. So this does about 700 L per
+RU: бесщёточный насос на 12 В, около 700 л
+
+58  00:01:46,840 --> 00:01:49,080
+EN: hour. Also goes up to a maximum I think
+RU: в час, максимальный напор, по-моему,
+
+59  00:01:49,080 --> 00:01:51,040
+EN: of about 5 m head. So even though
+RU: около 5 м.
+
+60  00:01:51,040 --> 00:01:52,400
+EN: it's quite small, it's quite a powerful
+RU: Он маленький, но довольно мощный.
+
+61  00:01:52,400 --> 00:01:54,920
+EN: pump. And then we've got some glycol
+RU: Ещё здесь вот такие
+
+62  00:01:54,920 --> 00:01:56,760
+EN: lines like this, which go inside the
+RU: гликолевые трубки, которые идут
+
+63  00:01:56,760 --> 00:01:58,480
+EN: machine, and I've got a bunch of
+RU: внутрь охладителя, и набор
+
+64  00:01:58,480 --> 00:02:01,080
+EN: different fittings. So what we do is we
+RU: разных фитингов. Сначала
+
+65  00:02:01,080 --> 00:02:03,800
+EN: first fit our return lines. Obviously,
+RU: ставим обратные линии.
+
+66  00:02:03,800 --> 00:02:06,280
+EN: you want to match up these sort of like
+RU: Конечно, нужно совместить
+
+67  00:02:06,280 --> 00:02:08,360
+EN: colors here. So we've got like two blue,
+RU: цвета: две синие трубки
+
+68  00:02:08,360 --> 00:02:10,200
+EN: two red. So two
+RU: и две красные. Синие —
+
+69  00:02:10,200 --> 00:02:12,240
+EN: for the glycol going out, and then the
+RU: для подачи гликоля,
+
+70  00:02:12,240 --> 00:02:14,680
+EN: two red are the glycol coming back in.
+RU: а красные — для возврата.
+
+71  00:02:14,680 --> 00:02:16,480
+EN: So what we're going to do is get these
+RU: Теперь берём
+
+72  00:02:16,480 --> 00:02:19,760
+EN: little quick connectors
+RU: вот эти быстроразъёмы,
+
+73  00:02:19,760 --> 00:02:20,960
+EN: like that.
+RU: вот так.
+
+74  00:02:20,960 --> 00:02:22,680
+EN: I've got these quick connectors like
+RU: Вот такие быстроразъёмы,
+
+75  00:02:22,680 --> 00:02:25,160
+EN: this. One, two.
+RU: раз, два.
+
+76  00:02:25,160 --> 00:02:26,840
+EN: And this piece that goes on the
+RU: И вот эта деталь
+
+77  00:02:26,840 --> 00:02:28,760
+EN: underside. So what I want to do is have
+RU: ставится снизу. Нужно продеть
+
+78  00:02:28,760 --> 00:02:30,120
+EN: this quick connector go through this
+RU: быстроразъём
+
+79  00:02:30,120 --> 00:02:32,280
+EN: threaded this hole here. Just drops
+RU: вот в это отверстие. Он просто
+
+80  00:02:32,280 --> 00:02:34,080
+EN: in that hole. From the underside, I'm
+RU: проваливается в него. Снизу
+
+81  00:02:34,080 --> 00:02:36,560
+EN: going to go with the nut like that.
+RU: накручиваю гайку, вот так.
+
+82  00:02:36,560 --> 00:02:38,200
+EN: And then what I'm going to do is screw
+RU: А потом прикручиваю
+
+83  00:02:38,200 --> 00:02:40,160
+EN: this onto the fitting like so on the
+RU: это к фитингу
+
+84  00:02:40,160 --> 00:02:41,840
+EN: inside. So it's a bit hard to see. I'm
+RU: изнутри. Тут плохо видно.
+
+85  00:02:41,840 --> 00:02:42,960
+EN: just going to stick my hand in this
+RU: Просуну руку
+
+86  00:02:42,960 --> 00:02:47,840
+EN: side. But I've got this one here.
+RU: с этой стороны. Вот этот,
+
+87  00:02:49,960 --> 00:02:52,480
+EN: Put that in there like that.
+RU: вставляю вот так.
+
+88  00:02:52,480 --> 00:02:54,800
+EN: Screw that nut on from the underside.
+RU: Снизу накручиваю гайку.
+
+89  00:02:54,800 --> 00:02:56,920
+EN: Right, do that nice and tight. They are
+RU: Затягиваю как следует.
+
+90  00:02:56,920 --> 00:02:58,760
+EN: plastic, so don't need to go crazy with
+RU: Но они пластиковые,
+
+91  00:02:58,760 --> 00:03:00,280
+EN: the tightness. Might give it like
+RU: сильно перетягивать не нужно.
+
+92  00:03:00,280 --> 00:03:02,560
+EN: another quarter turn with a spanner, but
+RU: Можно ещё на четверть оборота ключом,
+
+93  00:03:02,560 --> 00:03:04,000
+EN: certainly you don't want to go crazy
+RU: но точно не стоит
+
+94  00:03:04,000 --> 00:03:05,440
+EN: tight with that one.
+RU: затягивать слишком сильно.
+
+95  00:03:05,440 --> 00:03:08,600
+EN: There's just no need.
+RU: В этом нет нужды.
+
+96  00:03:10,880 --> 00:03:12,760
+EN: Now you can see I've got these barbs
+RU: Теперь штуцеры
+
+97  00:03:12,760 --> 00:03:14,920
+EN: securely on the underside. I'm going to
+RU: надёжно закреплены снизу.
+
+98  00:03:14,920 --> 00:03:16,560
+EN: use these hose clamps just cuz they come
+RU: Я поставлю хомуты,
+
+99  00:03:16,560 --> 00:03:18,280
+EN: with the kit. But in reality, you don't
+RU: раз они в комплекте. Хотя, честно,
+
+100  00:03:18,280 --> 00:03:20,360
+EN: have to be too worried about leaks
+RU: протечек внутри
+
+101  00:03:20,360 --> 00:03:22,520
+EN: internally on this side cuz the reality
+RU: можно не бояться:
+
+102  00:03:22,520 --> 00:03:24,240
+EN: is even if you did have a little bit of
+RU: даже если здесь немного
+
+103  00:03:24,240 --> 00:03:25,840
+EN: leakage here, it would end up just
+RU: подтекает, всё просто
+
+104  00:03:25,840 --> 00:03:28,680
+EN: dripping down into the bath anyway. So
+RU: стечёт обратно в бак.
+
+105  00:03:28,680 --> 00:03:31,280
+EN: it's really not a big stress, and
+RU: Так что это не страшно,
+
+106  00:03:31,280 --> 00:03:32,840
+EN: probably the hose clamps aren't even
+RU: и, честно говоря, хомуты здесь
+
+107  00:03:32,840 --> 00:03:34,480
+EN: required to be quite honest with you.
+RU: вообще не обязательны.
+
+108  00:03:34,480 --> 00:03:36,680
+EN: But look, they're in the kit anyway.
+RU: Но они всё равно в комплекте.
+
+109  00:03:36,680 --> 00:03:39,680
+EN: And you just go on there like that.
+RU: Надеваем вот так.
+
+110  00:03:39,680 --> 00:03:42,520
+EN: And then these little hose clamps are
+RU: Эти маленькие хомуты
+
+111  00:03:42,520 --> 00:03:44,880
+EN: pretty easy. You just squeeze them
+RU: очень простые: просто сжимаете
+
+112  00:03:44,880 --> 00:03:47,640
+EN: together like that. Sometimes if I can
+RU: их вот так.
+
+113  00:03:47,640 --> 00:03:49,560
+EN: be bothered, I get a pair of needle nose
+RU: Иногда, если не лень, беру тонкогубцы
+
+114  00:03:49,560 --> 00:03:51,400
+EN: pliers and actually then squeeze it a
+RU: и дожимаю
+
+115  00:03:51,400 --> 00:03:53,520
+EN: little bit more once they're sort of
+RU: чуть сильнее, когда хомут
+
+116  00:03:53,520 --> 00:03:55,760
+EN: hand tight. I give one more click. In
+RU: затянут рукой. Ещё на один щелчок.
+
+117  00:03:55,760 --> 00:03:57,960
+EN: fact, I might just do that now anyway.
+RU: Давайте я сейчас так и сделаю,
+
+118  00:03:57,960 --> 00:03:59,800
+EN: Show what I mean.
+RU: покажу, что имею в виду.
+
+119  00:03:59,800 --> 00:04:01,560
+EN: Yeah, just get some pliers like this,
+RU: Берём вот такие плоскогубцы
+
+120  00:04:01,560 --> 00:04:03,440
+EN: and then I just squeeze these maybe one
+RU: и дожимаем ещё
+
+121  00:04:03,440 --> 00:04:05,680
+EN: or two more clicks extra.
+RU: на один-два щелчка.
+
+122  00:04:05,680 --> 00:04:08,640
+EN: Yeah, like that. And this one here.
+RU: Вот так. И этот тоже.
+
+123  00:04:08,640 --> 00:04:10,840
+EN: Yeah, perfect. That's a nice tight
+RU: Отлично. Соединение
+
+124  00:04:10,840 --> 00:04:13,400
+EN: fitting. And then I've got my glycol
+RU: плотное. Дальше
+
+125  00:04:13,400 --> 00:04:15,680
+EN: line on here, and this is for the pump
+RU: гликолевая трубка к выходу
+
+126  00:04:15,680 --> 00:04:18,359
+EN: output. So what I do is I get this pump
+RU: насоса. Беру насос
+
+127  00:04:18,359 --> 00:04:21,000
+EN: like this, and one more hose clamp in
+RU: и ещё один хомут
+
+128  00:04:21,000 --> 00:04:22,840
+EN: the kit.
+RU: из комплекта.
+
+129  00:04:22,840 --> 00:04:24,600
+EN: Like this. So I'll put the hose clamp
+RU: Вот так. Надеваю хомут
+
+130  00:04:24,600 --> 00:04:27,480
+EN: on there on the tube. And then on these
+RU: на трубку. У этих
+
+131  00:04:27,480 --> 00:04:30,160
+EN: pumps, obviously this is the inlet side,
+RU: насосов вот здесь вход,
+
+132  00:04:30,160 --> 00:04:32,480
+EN: and this is the outlet side. So want the
+RU: а здесь выход. Нам нужно,
+
+133  00:04:32,480 --> 00:04:35,680
+EN: pump to have the outlet side go on there
+RU: чтобы трубка шла на выход насоса,
+
+134  00:04:35,680 --> 00:04:37,120
+EN: like that.
+RU: вот так.
+
+135  00:04:37,120 --> 00:04:38,320
+EN: And
+RU: Потом
+
+136  00:04:38,320 --> 00:04:40,880
+EN: then I get this hose clamp and clamp
+RU: беру хомут и зажимаю
+
+137  00:04:40,880 --> 00:04:44,040
+EN: this down like so.
+RU: вот так.
+
+138  00:04:44,440 --> 00:04:47,520
+EN: Once again, once that's in place,
+RU: Когда он на месте,
+
+139  00:04:47,520 --> 00:04:49,560
+EN: just get a set of pliers or something
+RU: снова беру плоскогубцы
+
+140  00:04:49,560 --> 00:04:51,000
+EN: like this,
+RU: или что-то такое
+
+141  00:04:51,000 --> 00:04:53,440
+EN: and just make sure that's really secure
+RU: и проверяю, что всё надёжно,
+
+142  00:04:53,440 --> 00:04:56,800
+EN: like so, like that.
+RU: вот так.
+
+143  00:04:57,680 --> 00:05:00,440
+EN: And do it right up. There we go.
+RU: Затягиваю до упора. Готово.
+
+144  00:05:00,440 --> 00:05:04,320
+EN: Perfect. Okay, so that is all done. And
+RU: Отлично, с этим всё.
+
+145  00:05:04,320 --> 00:05:07,240
+EN: as you can see, I've got my pump going
+RU: Как видите, насос подаёт
+
+146  00:05:07,240 --> 00:05:10,760
+EN: to both of the output lines like this.
+RU: на обе линии подачи.
+
+147  00:05:10,760 --> 00:05:13,040
+EN: And then I've got my
+RU: А дальше —
+
+148  00:05:13,040 --> 00:05:15,080
+EN: So the pump will pump glycol up through
+RU: насос качает гликоль вверх
+
+149  00:05:15,080 --> 00:05:17,080
+EN: here, go to these two blue lines, and
+RU: по двум синим линиям,
+
+150  00:05:17,080 --> 00:05:19,840
+EN: then the two return red lines like that.
+RU: а возвращается он по двум красным.
+
+151  00:05:19,840 --> 00:05:21,840
+EN: The other thing it's worth checking when
+RU: На этом этапе стоит ещё
+
+152  00:05:21,840 --> 00:05:24,240
+EN: you're at this stage is just making sure
+RU: проверить,
+
+153  00:05:24,240 --> 00:05:25,800
+EN: that the temperature probe is also
+RU: что датчик температуры
+
+154  00:05:25,800 --> 00:05:27,960
+EN: firmly plugged in, and it's nice and
+RU: плотно вставлен и хорошо
+
+155  00:05:27,960 --> 00:05:30,680
+EN: tight just so we are sure that it's
+RU: затянут, чтобы не было
+
+156  00:05:30,680 --> 00:05:32,720
+EN: watertight. So these have like a
+RU: протечек. Здесь стоит
+
+157  00:05:32,720 --> 00:05:35,240
+EN: thermistor probe, which is just located
+RU: датчик-терморезистор,
+
+158  00:05:35,240 --> 00:05:37,680
+EN: over here. And look, it's done up pretty
+RU: вот он. Он хорошо
+
+159  00:05:37,680 --> 00:05:39,000
+EN: tight. Look, I'll take it out. It's
+RU: затянут. Давайте я его выну.
+
+160  00:05:39,000 --> 00:05:41,440
+EN: actually replaceable. I'll show you what
+RU: Его можно заменить. Покажу,
+
+161  00:05:41,440 --> 00:05:43,720
+EN: that looks like. So it's got two
+RU: как он выглядит. Тут два
+
+162  00:05:43,720 --> 00:05:45,640
+EN: probes like that and a waterproof
+RU: щупа
+
+163  00:05:45,640 --> 00:05:47,600
+EN: connector. So one day this fails, you'll
+RU: и водонепроницаемый разъём. Если он сломается,
+
+164  00:05:47,600 --> 00:05:48,720
+EN: know how to replace it. It's pretty
+RU: вы будете знать, как его заменить.
+
+165  00:05:48,720 --> 00:05:50,160
+EN: straightforward. Basically, you just
+RU: Всё просто:
+
+166  00:05:50,160 --> 00:05:52,800
+EN: push that down into this little slot
+RU: вставляете его в этот паз.
+
+167  00:05:52,800 --> 00:05:54,160
+EN: here. So you can see like there's a
+RU: Видите, здесь
+
+168  00:05:54,160 --> 00:05:57,600
+EN: little copper heat sink here, and
+RU: маленькая медная гильза,
+
+169  00:05:57,600 --> 00:05:59,760
+EN: then drop that into the copper drop the
+RU: и сам датчик опускаем
+
+170  00:05:59,760 --> 00:06:01,760
+EN: probe itself into the copper heat sink
+RU: в эту медную гильзу,
+
+171  00:06:01,760 --> 00:06:03,080
+EN: like that.
+RU: вот так.
+
+172  00:06:03,080 --> 00:06:05,600
+EN: And then make sure to plug it in firmly
+RU: Вставляйте разъём плотно,
+
+173  00:06:05,600 --> 00:06:07,440
+EN: cuz if moisture gets into these types of
+RU: ведь если в такой разъём
+
+174  00:06:07,440 --> 00:06:09,280
+EN: fittings, it will give you a bad
+RU: попадёт влага, датчик будет
+
+175  00:06:09,280 --> 00:06:11,640
+EN: reading. So it's really important that
+RU: врать. Поэтому очень важно
+
+176  00:06:11,640 --> 00:06:13,920
+EN: you do this up tight. So after a long
+RU: затянуть его плотно, чтобы даже
+
+177  00:06:13,920 --> 00:06:15,280
+EN: period of time in a very moist
+RU: за долгое время
+
+178  00:06:15,280 --> 00:06:16,920
+EN: environment, no moisture gets into that
+RU: во влажной среде влага не попала
+
+179  00:06:16,920 --> 00:06:20,000
+EN: probe. So here we go. Do that up. And
+RU: в датчик. Вот, затягиваю.
+
+180  00:06:20,000 --> 00:06:22,720
+EN: that is all done. Lastly, you'll notice
+RU: Готово. И последнее:
+
+181  00:06:22,720 --> 00:06:24,920
+EN: just next to this tube says max level.
+RU: у этой трубки есть отметка MAX.
+
+182  00:06:24,920 --> 00:06:26,480
+EN: This is where you want to fill up your
+RU: До неё и нужно заливать
+
+183  00:06:26,480 --> 00:06:28,800
+EN: glycol. Now you got your glycol and
+RU: гликоль. Смесь гликоля
+
+184  00:06:28,800 --> 00:06:30,280
+EN: water mixture you fill up to here, but
+RU: с водой заливаете досюда,
+
+185  00:06:30,280 --> 00:06:31,680
+EN: then the other thing you have to do is
+RU: но потом,
+
+186  00:06:31,680 --> 00:06:33,280
+EN: once you fill the jacket of the
+RU: когда заполните рубашку
+
+187  00:06:33,280 --> 00:06:34,560
+EN: fermenter,
+RU: ферментера,
+
+188  00:06:34,560 --> 00:06:36,640
+EN: you then will have to then top this up
+RU: нужно будет долить
+
+189  00:06:36,640 --> 00:06:38,120
+EN: again cuz most of the time you'll fill
+RU: ещё: обычно, когда заполняется
+
+190  00:06:38,120 --> 00:06:39,360
+EN: up the jacket of the fermenter and the
+RU: рубашка ферментера,
+
+191  00:06:39,360 --> 00:06:41,800
+EN: liquid level drop a little bit as well.
+RU: уровень в баке немного падает.
+
+192  00:06:41,800 --> 00:06:43,320
+EN: Okay, so now I've got all these glycol
+RU: Итак, все
+
+193  00:06:43,320 --> 00:06:45,080
+EN: lines set up. All I have to do is get
+RU: гликолевые линии подключены. Осталось
+
+194  00:06:45,080 --> 00:06:47,720
+EN: this pump plugged into power. So I've
+RU: подключить насос к питанию.
+
+195  00:06:47,720 --> 00:06:49,680
+EN: got this cable coming out of here. Now
+RU: Отсюда выходит кабель.
+
+196  00:06:49,680 --> 00:06:51,600
+EN: sure you could just have it in the door
+RU: Можно, конечно, просто зажать кабель
+
+197  00:06:51,600 --> 00:06:53,200
+EN: jamb like that. It's not really that
+RU: крышкой, но это не очень
+
+198  00:06:53,200 --> 00:06:55,400
+EN: nice. What we've actually got is a
+RU: красиво. Поэтому у нас есть
+
+199  00:06:55,400 --> 00:06:58,520
+EN: little gate here. So the cable for the
+RU: небольшой кабельный ввод. Кабель
+
+200  00:06:58,520 --> 00:07:00,880
+EN: pump can go through that gate. So what
+RU: насоса проходит через него.
+
+201  00:07:00,880 --> 00:07:02,600
+EN: you can do is to take off these screws
+RU: Откручиваем эти винты,
+
+202  00:07:02,600 --> 00:07:04,640
+EN: here. Like that. Now I'm just using a
+RU: вот так. Я использую
+
+203  00:07:04,640 --> 00:07:07,280
+EN: one pump configuration because I'm just
+RU: схему с одним насосом,
+
+204  00:07:07,280 --> 00:07:09,040
+EN: going to permanently pressurize the
+RU: потому что в линиях будет
+
+205  00:07:09,040 --> 00:07:12,680
+EN: lines. So these two glycol lines will
+RU: постоянное давление. Обе гликолевые линии
+
+206  00:07:12,680 --> 00:07:15,120
+EN: both be pressurized all the time. And
+RU: всё время под давлением.
+
+207  00:07:15,120 --> 00:07:16,400
+EN: that's because I want to set this unit
+RU: Я хочу подключить этот охладитель
+
+208  00:07:16,400 --> 00:07:18,200
+EN: up with the glycol controller and the
+RU: вместе с гликолевым контроллером
+
+209  00:07:18,200 --> 00:07:19,880
+EN: RAPT glycol chiller, which is sort of
+RU: RAPT — это наше рекомендуемое
+
+210  00:07:19,880 --> 00:07:22,400
+EN: our recommended solution. So just lift
+RU: решение. Приподнимаем
+
+211  00:07:22,400 --> 00:07:24,200
+EN: that up like that and put the gate
+RU: вот так и вставляем
+
+212  00:07:24,200 --> 00:07:26,000
+EN: through there. This whole lid can come
+RU: кабельный ввод. Крышку можно
+
+213  00:07:26,000 --> 00:07:28,760
+EN: off, but not once you've got these all
+RU: снять целиком, но не после того,
+
+214  00:07:28,760 --> 00:07:30,720
+EN: installed. So the other way to do it is
+RU: как всё установлено. Иначе можно
+
+215  00:07:30,720 --> 00:07:32,800
+EN: put this cable in or if you've got more
+RU: сначала провести кабель. А если кабелей
+
+216  00:07:32,800 --> 00:07:34,960
+EN: cabling or more complicated looming or
+RU: больше, проводка сложнее
+
+217  00:07:34,960 --> 00:07:36,720
+EN: multiple pumps or something, you may
+RU: или насосов несколько,
+
+218  00:07:36,720 --> 00:07:38,680
+EN: want to put the pump in before you
+RU: лучше поставить насос до того,
+
+219  00:07:38,680 --> 00:07:40,680
+EN: install all of these quick
+RU: как установите все быстроразъёмы.
+
+220  00:07:40,680 --> 00:07:42,680
+EN: connectors. Anyway, so you've got that,
+RU: Итак, кабель на месте,
+
+221  00:07:42,680 --> 00:07:45,040
+EN: and then just put the screws back in to
+RU: закручиваем винты обратно,
+
+222  00:07:45,040 --> 00:07:47,280
+EN: hold the lid down.
+RU: чтобы прижать крышку.
+
+223  00:07:47,280 --> 00:07:49,120
+EN: Like that.
+RU: Вот так.
+
+224  00:07:49,120 --> 00:07:51,800
+EN: And then the other one just here like
+RU: И второй вот здесь,
+
+225  00:07:51,800 --> 00:07:54,120
+EN: so.
+RU: вот так.
+
+226  00:07:54,120 --> 00:07:56,440
+EN: All right, that's it. So now I'm ready
+RU: Всё. Теперь можно
+
+227  00:07:56,440 --> 00:07:58,880
+EN: to fill this up and plug it in. Please
+RU: заливать и включать.
+
+228  00:07:58,880 --> 00:08:01,800
+EN: do not put concentrated glycol directly
+RU: Не заливайте концентрированный гликоль
+
+229  00:08:01,800 --> 00:08:03,440
+EN: in the machine. It doesn't even work as
+RU: прямо в охладитель. Он даже работает
+
+230  00:08:03,440 --> 00:08:04,800
+EN: well as diluting it, and obviously it's
+RU: хуже разбавленного, и, конечно,
+
+231  00:08:04,800 --> 00:08:06,720
+EN: a lot cheaper if you're diluting it with
+RU: разбавлять его водой
+
+232  00:08:06,720 --> 00:08:08,720
+EN: water. So the glycol that we sell is a
+RU: гораздо дешевле. Мы продаём гликоль
+
+233  00:08:08,720 --> 00:08:11,200
+EN: concentrate. It's pure glycol. And what
+RU: в виде концентрата, это чистый гликоль.
+
+234  00:08:11,200 --> 00:08:13,000
+EN: you want to do is add that into
+RU: Его нужно развести
+
+235  00:08:13,000 --> 00:08:15,640
+EN: something like a big jug. So these 5 L
+RU: в большом кувшине.
+
+236  00:08:15,640 --> 00:08:17,680
+EN: big jugs are kind of perfect cuz this 5
+RU: Такие 5-литровые кувшины идеальны:
+
+237  00:08:17,680 --> 00:08:19,960
+EN: L will fit directly in here. I think
+RU: 5 литров как раз сюда помещаются. По-моему,
+
+238  00:08:19,960 --> 00:08:21,240
+EN: it's about 5 L
+RU: 5 литров —
+
+239  00:08:21,240 --> 00:08:22,920
+EN: pretty much to this max fill level as
+RU: это почти до отметки MAX.
+
+240  00:08:22,920 --> 00:08:26,000
+EN: well. So what I've got is 25% glycol and
+RU: У меня в кувшине 25% гликоля
+
+241  00:08:26,000 --> 00:08:28,360
+EN: 75% water in this jug. Look, if you
+RU: и 75% воды.
+
+242  00:08:28,360 --> 00:08:29,960
+EN: somehow mix it up and you want to double
+RU: Если вдруг перепутали и хотите
+
+243  00:08:29,960 --> 00:08:31,800
+EN: confirm, you can also use your
+RU: перепроверить, возьмите
+
+244  00:08:31,800 --> 00:08:34,000
+EN: brewing hydrometer or an EasyDens or
+RU: пивной ареометр, EasyDens
+
+245  00:08:34,000 --> 00:08:35,000
+EN: something like that. Anything that
+RU: или что-то подобное,
+
+246  00:08:35,000 --> 00:08:36,919
+EN: measures specific gravity. And we're
+RU: что измеряет плотность.
+
+247  00:08:36,919 --> 00:08:39,039
+EN: aiming for a specific gravity of round
+RU: Нам нужна плотность
+
+248  00:08:39,039 --> 00:08:42,400
+EN: about 1.020,
+RU: около 1,020,
+
+249  00:08:43,120 --> 00:08:44,560
+EN: I think. Somewhere around about there.
+RU: по-моему. Примерно так.
+
+250  00:08:44,560 --> 00:08:46,120
+EN: Anyway, so somewhere in that range will
+RU: В общем, где-то в этом диапазоне.
+
+251  00:08:46,120 --> 00:08:47,520
+EN: kind of get you there. That means you
+RU: Тогда можно
+
+252  00:08:47,520 --> 00:08:49,800
+EN: can get down to round about sort of -10
+RU: опуститься примерно до −10
+
+253  00:08:49,800 --> 00:08:51,480
+EN: or something like that without freezing
+RU: и не заморозить
+
+254  00:08:51,480 --> 00:08:52,840
+EN: the tank. And you really don't want to
+RU: бак. А замораживать бак
+
+255  00:08:52,840 --> 00:08:54,640
+EN: freeze the tank, I should say, because
+RU: точно не стоит:
+
+256  00:08:54,640 --> 00:08:56,320
+EN: if you freeze the tank, it can
+RU: если он замёрзнет, это может
+
+257  00:08:56,320 --> 00:08:58,280
+EN: potentially damage the pump, and you
+RU: повредить насос,
+
+258  00:08:58,280 --> 00:09:00,160
+EN: have to replace the pump. Look, luckily
+RU: и придётся его менять. К счастью,
+
+259  00:09:00,160 --> 00:09:01,880
+EN: the pumps are not expensive, but you
+RU: насосы недорогие,
+
+260  00:09:01,880 --> 00:09:03,680
+EN: know, you want to avoid that. So you
+RU: но лучше этого избежать.
+
+261  00:09:03,680 --> 00:09:05,320
+EN: fill up the tank like that. Now let's
+RU: Заливаем бак вот так.
+
+262  00:09:05,320 --> 00:09:07,680
+EN: say you make a mistake. Let's say you
+RU: Допустим, вы ошиблись,
+
+263  00:09:07,680 --> 00:09:09,800
+EN: really stuff this process up, and you
+RU: что-то напутали
+
+264  00:09:09,800 --> 00:09:12,760
+EN: somehow overfill it or something like
+RU: и перелили,
+
+265  00:09:12,760 --> 00:09:15,120
+EN: that, you can also empty the tank back
+RU: бак можно опорожнить.
+
+266  00:09:15,120 --> 00:09:17,240
+EN: out. This is also a good idea
+RU: Это также полезно,
+
+267  00:09:17,240 --> 00:09:19,520
+EN: if let's say you are in a situation
+RU: например,
+
+268  00:09:19,520 --> 00:09:20,360
+EN: where you're putting it away for
+RU: когда вы убираете охладитель
+
+269  00:09:20,360 --> 00:09:21,720
+EN: storage. You kind of want to dry the
+RU: на хранение. Бак нужно осушить,
+
+270  00:09:21,720 --> 00:09:22,840
+EN: tank out, but you don't really want to
+RU: но переворачивать
+
+271  00:09:22,840 --> 00:09:24,800
+EN: tip the machine upside down because you
+RU: охладитель вверх дном не стоит,
+
+272  00:09:24,800 --> 00:09:26,160
+EN: know, then you have that problem with
+RU: ведь тогда снова
+
+273  00:09:26,160 --> 00:09:28,000
+EN: oil from the compressor migrating
+RU: масло из компрессора
+
+274  00:09:28,000 --> 00:09:29,880
+EN: through the other parts again. So what
+RU: перетечёт куда не надо.
+
+275  00:09:29,880 --> 00:09:31,480
+EN: you can do if you want to empty it out,
+RU: Чтобы слить жидкость,
+
+276  00:09:31,480 --> 00:09:33,120
+EN: you basically pull it over so it's sort
+RU: сдвиньте охладитель так,
+
+277  00:09:33,120 --> 00:09:34,560
+EN: of hanging teetering on the edge of the
+RU: чтобы он слегка свисал с края
+
+278  00:09:34,560 --> 00:09:37,840
+EN: bench. And what you can do is go to the
+RU: стола. Загляните
+
+279  00:09:37,840 --> 00:09:40,680
+EN: underside of the machine like this.
+RU: под низ охладителя, вот так.
+
+280  00:09:40,680 --> 00:09:42,840
+EN: Oops. There we go. And you'll see
+RU: Ой. Вот. Здесь
+
+281  00:09:42,840 --> 00:09:45,200
+EN: there's this little bung cap here. So
+RU: есть маленькая сливная пробка.
+
+282  00:09:45,200 --> 00:09:46,960
+EN: what we can do is get this big jug once
+RU: Снова берём большой кувшин.
+
+283  00:09:46,960 --> 00:09:48,840
+EN: again. A 5 L big jug is kind of perfect
+RU: 5-литровый кувшин
+
+284  00:09:48,840 --> 00:09:51,200
+EN: for this job. Pull out that bung, and as
+RU: для этого идеален. Вынимаем пробку,
+
+285  00:09:51,200 --> 00:09:52,640
+EN: you can see, we can just empty the
+RU: и, как видите,
+
+286  00:09:52,640 --> 00:09:56,360
+EN: entire tank out like that. And that is
+RU: весь бак сливается.
+
+287  00:09:56,360 --> 00:09:58,840
+EN: the correct way to empty the tank for
+RU: Так правильно сливать бак
+
+288  00:09:58,840 --> 00:10:00,600
+EN: long-term storage if you're turning the
+RU: перед долгим хранением,
+
+289  00:10:00,600 --> 00:10:02,480
+EN: machine off. So once everything's set
+RU: если вы отключаете охладитель.
+
+290  00:10:02,480 --> 00:10:04,120
+EN: up, what you need to do is turn on the
+RU: Когда всё готово,
+
+291  00:10:04,120 --> 00:10:06,160
+EN: glycol chiller and hit the set button
+RU: включите охладитель и нажмите SET,
+
+292  00:10:06,160 --> 00:10:07,720
+EN: here to set the temperature. As you can
+RU: чтобы задать температуру.
+
+293  00:10:07,720 --> 00:10:09,960
+EN: see, you can go as high as 50° is the
+RU: Максимальная уставка —
+
+294  00:10:09,960 --> 00:10:11,360
+EN: highest set point. Now, it obviously
+RU: 50°. Конечно,
+
+295  00:10:11,360 --> 00:10:13,480
+EN: won't heat up to 50°. You have to use a
+RU: до 50° он не нагреет.
+
+296  00:10:13,480 --> 00:10:15,800
+EN: heater for that. This is only a chiller.
+RU: Нужен нагреватель — это только охладитель.
+
+297  00:10:15,800 --> 00:10:17,640
+EN: But yeah, you can set to 50 and then
+RU: Можно поставить 50,
+
+298  00:10:17,640 --> 00:10:19,320
+EN: if you press up one more time, it'll
+RU: а если нажать «вверх» ещё раз,
+
+299  00:10:19,320 --> 00:10:20,680
+EN: cycle back down to the lowest
+RU: значение перескочит на минимальное —
+
+300  00:10:20,680 --> 00:10:23,680
+EN: temperature, which is -18. So, that's
+RU: −18. Таков
+
+301  00:10:23,680 --> 00:10:25,240
+EN: the temperature range at which this
+RU: диапазон температур,
+
+302  00:10:25,240 --> 00:10:26,320
+EN: operates.
+RU: в котором он работает.
+
+303  00:10:26,320 --> 00:10:27,840
+EN: I think a good temperature for glycol
+RU: По-моему, для гликоля хорошо
+
+304  00:10:27,840 --> 00:10:29,320
+EN: chiller is probably slightly into the
+RU: чуть ниже нуля:
+
+305  00:10:29,320 --> 00:10:31,320
+EN: negatives, maybe -2 or something like
+RU: где-то −2
+
+306  00:10:31,320 --> 00:10:33,520
+EN: that is pretty good or maybe even -4 or
+RU: или даже −4
+
+307  00:10:33,520 --> 00:10:34,560
+EN: something.
+RU: или около того.
+
+308  00:10:34,560 --> 00:10:37,000
+EN: And then hit the set button again.
+RU: Снова нажимаем SET.
+
+309  00:10:37,000 --> 00:10:39,400
+EN: You can select Celsius or Fahrenheit
+RU: Можно выбрать Цельсий или Фаренгейт,
+
+310  00:10:39,400 --> 00:10:41,920
+EN: here like that. And then if you hold
+RU: вот так. Если удерживать
+
+311  00:10:41,920 --> 00:10:43,480
+EN: down the set button, it'll save the
+RU: SET, настройки сохранятся
+
+312  00:10:43,480 --> 00:10:46,520
+EN: settings and go back to the home screen.
+RU: и откроется главный экран.
+
+313  00:10:46,520 --> 00:10:48,200
+EN: The other way to control the chiller is
+RU: Управлять охладителем можно
+
+314  00:10:48,200 --> 00:10:50,840
+EN: by using the RAPT Brew app. So, this is
+RU: и через приложение RAPT Brew. Оно есть
+
+315  00:10:50,840 --> 00:10:53,320
+EN: available on Android and also on iPhone.
+RU: для Android и для iPhone.
+
+316  00:10:53,320 --> 00:10:55,920
+EN: So, just search RAPT Brew on your
+RU: Найдите RAPT Brew
+
+317  00:10:55,920 --> 00:10:57,400
+EN: whatever device you're going to use and
+RU: на своём устройстве,
+
+318  00:10:57,400 --> 00:10:58,520
+EN: it'll come up there. So, make sure to
+RU: и оно появится в поиске.
+
+319  00:10:58,520 --> 00:10:59,600
+EN: install that one if you haven't done
+RU: Установите его,
+
+320  00:10:59,600 --> 00:11:01,920
+EN: that already. And then make sure to add
+RU: если ещё не установили. Затем добавьте
+
+321  00:11:01,920 --> 00:11:03,480
+EN: the device. So, click on glycol chiller
+RU: устройство: выберите «Гликолевый охладитель».
+
+322  00:11:03,480 --> 00:11:05,480
+EN: in this case and as you can see, there's
+RU: Как видите,
+
+323  00:11:05,480 --> 00:11:06,680
+EN: different signal strengths. We've
+RU: уровень сигнала разный.
+
+324  00:11:06,680 --> 00:11:08,160
+EN: actually got two glycol chillers in the
+RU: У нас в офисе два
+
+325  00:11:08,160 --> 00:11:10,320
+EN: office here and one is right next to me,
+RU: охладителя, и один стоит рядом со мной,
+
+326  00:11:10,320 --> 00:11:11,240
+EN: which is why it's giving out the
+RU: поэтому сигнал
+
+327  00:11:11,240 --> 00:11:12,400
+EN: strongest signal. So, I'm going to
+RU: от него самый сильный.
+
+328  00:11:12,400 --> 00:11:14,800
+EN: choose the top one, add the device, and
+RU: Выбираю верхний, «Добавить устройство»
+
+329  00:11:14,800 --> 00:11:16,440
+EN: then just type in the name you want to
+RU: и ввожу имя
+
+330  00:11:16,440 --> 00:11:18,080
+EN: add for that device. I'm just going to
+RU: для устройства. Назову его так:
+
+331  00:11:18,080 --> 00:11:20,240
+EN: call this RAPT Chiller. You can call it
+RU: RAPT Chiller. Назвать можно
+
+332  00:11:20,240 --> 00:11:21,640
+EN: whatever you like.
+RU: как угодно.
+
+333  00:11:21,640 --> 00:11:26,560
+EN: And then make sure to hit okay.
+RU: Нажимаем «ОК».
+
+334  00:11:28,200 --> 00:11:30,280
+EN: Okay, so now that's done, I can jump on
+RU: Готово. Захожу
+
+335  00:11:30,280 --> 00:11:32,440
+EN: the device and I can see the current set
+RU: в устройство и вижу, какая температура
+
+336  00:11:32,440 --> 00:11:34,839
+EN: temperature. I can also just use the
+RU: задана сейчас. Можно сделать
+
+337  00:11:34,839 --> 00:11:37,080
+EN: swipe upwards, so from the bottom there
+RU: свайп вверх снизу экрана,
+
+338  00:11:37,080 --> 00:11:38,760
+EN: and then you can see the temperature set
+RU: и видно, что задано
+
+339  00:11:38,760 --> 00:11:40,520
+EN: 10°. But I can adjust that to whatever I
+RU: 10°. Но я могу поставить любую
+
+340  00:11:40,520 --> 00:11:42,440
+EN: want. Just make sure to hit the apply
+RU: температуру. Только нажмите «Применить»
+
+341  00:11:42,440 --> 00:11:43,960
+EN: button the top right-hand corner, so it
+RU: в правом верхнем углу,
+
+342  00:11:43,960 --> 00:11:45,520
+EN: saves the setting and sends it to the
+RU: чтобы настройка сохранилась и ушла
+
+343  00:11:45,520 --> 00:11:46,640
+EN: RAPT
+RU: на гликолевый охладитель RAPT.
+
+344  00:11:46,640 --> 00:11:48,920
+EN: glycol chiller. Now, lastly, the
+RU: И последнее:
+
+345  00:11:48,920 --> 00:11:50,320
+EN: other thing you'll notice when you
+RU: когда вы подключаетесь
+
+346  00:11:50,320 --> 00:11:52,400
+EN: connect to the device via Bluetooth,
+RU: к устройству по Bluetooth,
+
+347  00:11:52,400 --> 00:11:54,320
+EN: you'll see an icon on the actual chiller
+RU: на самом охладителе появляется значок,
+
+348  00:11:54,320 --> 00:11:56,680
+EN: itself to show that your phone connected
+RU: который показывает, что телефон подключён
+
+349  00:11:56,680 --> 00:11:58,040
+EN: to the device.
+RU: к устройству.
+
+350  00:11:58,040 --> 00:12:00,160
+EN: For this demo, I'm going to use the 30 L
+RU: Для демонстрации я возьму
+
+351  00:12:00,160 --> 00:12:01,640
+EN: All Rounder. Obviously, this is quite a
+RU: 30-литровый All Rounder.
+
+352  00:12:01,640 --> 00:12:04,000
+EN: small compact fermenter, so it can be
+RU: Это довольно компактный ферментер,
+
+353  00:12:04,000 --> 00:12:05,680
+EN: fit on the bench. Look, if you're using
+RU: он помещается на столе.
+
+354  00:12:05,680 --> 00:12:07,120
+EN: small fermenters like this, I still
+RU: Для небольших ферментеров, по-моему,
+
+355  00:12:07,120 --> 00:12:08,760
+EN: think things like a chamber are really
+RU: ферментационная камера —
+
+356  00:12:08,760 --> 00:12:10,080
+EN: good option for heating and cooling,
+RU: отличный вариант для нагрева и охлаждения,
+
+357  00:12:10,080 --> 00:12:11,839
+EN: probably my preferred option. However, a
+RU: я бы выбрал её. Но многие
+
+358  00:12:11,839 --> 00:12:13,360
+EN: lot of you guys using big stainless
+RU: из вас используют
+
+359  00:12:13,360 --> 00:12:14,880
+EN: fermenters like the BrewBuilt big,
+RU: большие стальные ферментеры, например BrewBuilt,
+
+360  00:12:14,880 --> 00:12:16,320
+EN: bigger fermenters, they don't fit in the
+RU: а такие в камеру
+
+361  00:12:16,320 --> 00:12:17,720
+EN: chambers that well, so you're really
+RU: толком не влезают,
+
+362  00:12:17,720 --> 00:12:20,360
+EN: forced to have to use glycol. So, let's
+RU: и приходится использовать гликоль.
+
+363  00:12:20,360 --> 00:12:22,800
+EN: pretend that this is a big fermenter
+RU: Представим, что это большой ферментер.
+
+364  00:12:22,800 --> 00:12:25,640
+EN: and what you've got is these glycol
+RU: Вот такие
+
+365  00:12:25,640 --> 00:12:27,040
+EN: lines. We started to sell these on the
+RU: гликолевые шланги. Недавно мы начали
+
+366  00:12:27,040 --> 00:12:29,120
+EN: website and they're already color-coded
+RU: продавать их на сайте, они уже размечены
+
+367  00:12:29,120 --> 00:12:32,280
+EN: nicely with the blue and red tubing, as
+RU: цветом: синие и красные,
+
+368  00:12:32,280 --> 00:12:34,880
+EN: you can see there. Now, before I plug
+RU: как видите. Прежде чем подключать
+
+369  00:12:34,880 --> 00:12:36,880
+EN: this into the glycol chiller and just
+RU: их к охладителю
+
+370  00:12:36,880 --> 00:12:38,400
+EN: plug it into the jacket, I got to
+RU: и к рубашке, нужно
+
+371  00:12:38,400 --> 00:12:39,720
+EN: explain there's a couple different
+RU: объяснить, что есть пара
+
+372  00:12:39,720 --> 00:12:41,800
+EN: methods that you can set this up. Now,
+RU: способов подключения.
+
+373  00:12:41,800 --> 00:12:43,520
+EN: the first way is if you've got just a
+RU: Первый — если у вас просто
+
+374  00:12:43,520 --> 00:12:45,440
+EN: temperature controller, one thing you
+RU: контроллер температуры.
+
+375  00:12:45,440 --> 00:12:48,160
+EN: could do is just get a temp control box
+RU: Можно взять блок управления температурой
+
+376  00:12:48,160 --> 00:12:50,440
+EN: and you know, you could essentially plug
+RU: и включить
+
+377  00:12:50,440 --> 00:12:52,880
+EN: the pump itself into the temp controller
+RU: сам насос в этот блок.
+
+378  00:12:52,880 --> 00:12:55,400
+EN: box. Obviously, if you're doing
+RU: Если делать так,
+
+379  00:12:55,400 --> 00:12:57,720
+EN: that, I'd want to use the blue outlet
+RU: я бы взял синюю розетку,
+
+380  00:12:57,720 --> 00:12:59,280
+EN: cuz that's the cooling out of the
+RU: это выход на охлаждение
+
+381  00:12:59,280 --> 00:13:01,320
+EN: temp controller box. Could use an
+RU: блока управления. Подойдёт
+
+382  00:13:01,320 --> 00:13:03,200
+EN: STC-1000,
+RU: STC-1000,
+
+383  00:13:03,200 --> 00:13:05,360
+EN: an Inkbird or whatever. Look,
+RU: Inkbird или любой другой.
+
+384  00:13:05,360 --> 00:13:07,160
+EN: our RAPT temp controllers are kind of
+RU: Наши контроллеры температуры RAPT
+
+385  00:13:07,160 --> 00:13:08,800
+EN: nice in the sense that there's some
+RU: хороши интеграцией
+
+386  00:13:08,800 --> 00:13:10,720
+EN: integration between also this control
+RU: между этим блоком управления
+
+387  00:13:10,720 --> 00:13:14,040
+EN: box and these chillers and also these
+RU: и охладителями, а ещё
+
+388  00:13:14,040 --> 00:13:16,320
+EN: can work with the RAPT Pills as well.
+RU: они работают с RAPT Pill.
+
+389  00:13:16,320 --> 00:13:17,640
+EN: So, look, you're always going to get
+RU: Так что вы всегда получите
+
+390  00:13:17,640 --> 00:13:19,680
+EN: much more functionality out of a
+RU: больше возможностей
+
+391  00:13:19,680 --> 00:13:21,200
+EN: RAPT product cuz they'll kind of talk to
+RU: от продуктов RAPT: они общаются
+
+392  00:13:21,200 --> 00:13:22,839
+EN: each other or work better. But
+RU: друг с другом и работают лучше.
+
+393  00:13:22,839 --> 00:13:24,080
+EN: ultimately, that's one method. Now,
+RU: Но это лишь один способ.
+
+394  00:13:24,080 --> 00:13:25,960
+EN: obviously, if you're going to this path,
+RU: Если пойти этим путём
+
+395  00:13:25,960 --> 00:13:28,280
+EN: then if I was to use another output, I'd
+RU: и задействовать второй выход,
+
+396  00:13:28,280 --> 00:13:29,400
+EN: have to change the plumbing cuz
+RU: придётся переделать подключение,
+
+397  00:13:29,400 --> 00:13:30,880
+EN: obviously, this pump at the moment is
+RU: ведь сейчас этот насос
+
+398  00:13:30,880 --> 00:13:33,280
+EN: rigged up cuz it's pressurizing both
+RU: подаёт давление сразу
+
+399  00:13:33,280 --> 00:13:35,720
+EN: of the lines on the glycol chiller. But
+RU: в обе линии охладителя.
+
+400  00:13:35,720 --> 00:13:38,080
+EN: if I wanted to use two fermenters,
+RU: А для двух ферментеров
+
+401  00:13:38,080 --> 00:13:42,200
+EN: I'd have to have one pump per output and
+RU: нужен отдельный насос на каждый выход
+
+402  00:13:42,200 --> 00:13:44,400
+EN: then plumb it slightly differently, take
+RU: и немного другая схема: убрать
+
+403  00:13:44,400 --> 00:13:46,160
+EN: out that Y piece that you saw inside the
+RU: тройник, который вы видели
+
+404  00:13:46,160 --> 00:13:48,560
+EN: chiller before, and then turn each pump
+RU: в охладителе, и включать каждый насос
+
+405  00:13:48,560 --> 00:13:50,880
+EN: on separately. So, these you know,
+RU: отдельно.
+
+406  00:13:50,880 --> 00:13:52,720
+EN: brushless pumps with 12 V, they're sold
+RU: Бесщёточные насосы на 12 В продаются
+
+407  00:13:52,720 --> 00:13:54,080
+EN: separately on the website, so you can
+RU: отдельно на сайте,
+
+408  00:13:54,080 --> 00:13:55,720
+EN: easily get hold of them. And obviously,
+RU: их легко купить. И, конечно,
+
+409  00:13:55,720 --> 00:13:56,960
+EN: range of different temp controllers you
+RU: есть разные контроллеры температуры,
+
+410  00:13:56,960 --> 00:13:58,640
+EN: can buy yourself. However, there's a
+RU: которые можно купить. Но есть
+
+411  00:13:58,640 --> 00:14:00,720
+EN: better way to set this up and that is
+RU: способ получше —
+
+412  00:14:00,720 --> 00:14:04,520
+EN: with this type of temperature and glycol
+RU: вот такой контроллер температуры
+
+413  00:14:04,520 --> 00:14:06,600
+EN: controller. So, this particular one, it
+RU: и подачи гликоля.
+
+414  00:14:06,600 --> 00:14:09,280
+EN: has actually a pinch valve integrated
+RU: В него встроен пережимной клапан
+
+415  00:14:09,280 --> 00:14:10,920
+EN: into the front of the unit. So, I'm
+RU: на передней панели.
+
+416  00:14:10,920 --> 00:14:12,440
+EN: going to show you in this video how to
+RU: В этом видео я покажу,
+
+417  00:14:12,440 --> 00:14:14,800
+EN: set this up. It's slightly different set
+RU: как его настроить. Подключение немного
+
+418  00:14:14,800 --> 00:14:16,920
+EN: up. It's quite easy to do and there's
+RU: другое. Это несложно, и есть
+
+419  00:14:16,920 --> 00:14:19,320
+EN: multiple benefits of using this type of
+RU: много плюсов в использовании
+
+420  00:14:19,320 --> 00:14:21,440
+EN: RAPT glycol controller. So, with the
+RU: гликолевого контроллера RAPT.
+
+421  00:14:21,440 --> 00:14:24,120
+EN: glycol controller, the setup is a little
+RU: С гликолевым контроллером схема
+
+422  00:14:24,120 --> 00:14:25,600
+EN: bit different. We get this power pack,
+RU: немного другая. Берём блок питания,
+
+423  00:14:25,600 --> 00:14:28,000
+EN: plug that into a normal 240 V socket and
+RU: включаем в обычную розетку на 240 В,
+
+424  00:14:28,000 --> 00:14:30,200
+EN: just run the pump as normal. Then what
+RU: и насос просто работает.
+
+425  00:14:30,200 --> 00:14:32,920
+EN: we do is we get these glycol lines. Now,
+RU: Дальше берём гликолевые шланги.
+
+426  00:14:32,920 --> 00:14:35,320
+EN: I must say, since we moved over to all
+RU: Скажу честно: с тех пор как мы перешли
+
+427  00:14:35,320 --> 00:14:37,160
+EN: the dry break Duotights, these are
+RU: на Duotight с запорным клапаном,
+
+428  00:14:37,160 --> 00:14:40,959
+EN: an absolute joy to use cuz historically,
+RU: пользоваться ими одно удовольствие. Раньше
+
+429  00:14:40,959 --> 00:14:42,280
+EN: you know, you would have hoses
+RU: при каждом отключении
+
+430  00:14:42,280 --> 00:14:43,600
+EN: disconnecting and connecting and every
+RU: и подключении шлангов
+
+431  00:14:43,600 --> 00:14:45,120
+EN: time you did that, glycol would go all
+RU: гликоль разливался
+
+432  00:14:45,120 --> 00:14:46,400
+EN: over the floor. It's kind of sticky
+RU: по всему полу. Он довольно липкий,
+
+433  00:14:46,400 --> 00:14:48,440
+EN: stuff as well, tends to grow bacteria
+RU: и в нём легко растут бактерии
+
+434  00:14:48,440 --> 00:14:51,040
+EN: and mold really easily because of the
+RU: и плесень: гликоль
+
+435  00:14:51,040 --> 00:14:53,360
+EN: sugary nature of the glycol. So, look,
+RU: сладковатый.
+
+436  00:14:53,360 --> 00:14:55,640
+EN: this is so much better. And what you do
+RU: Сейчас всё намного лучше.
+
+437  00:14:55,640 --> 00:14:58,160
+EN: is you clip them onto the chiller
+RU: Просто защёлкиваем их на охладителе,
+
+438  00:14:58,160 --> 00:15:01,680
+EN: like that. Then what we do is we go into
+RU: вот так. Затем подключаем
+
+439  00:15:01,680 --> 00:15:03,600
+EN: the glycol control box. So, let's say I
+RU: к гликолевому контроллеру.
+
+440  00:15:03,600 --> 00:15:06,400
+EN: go around this direction and plug it in
+RU: Веду шланг вот сюда и вставляю
+
+441  00:15:06,400 --> 00:15:09,280
+EN: like this.
+RU: вот так.
+
+442  00:15:09,280 --> 00:15:12,480
+EN: And then what we do is we get
+RU: Дальше берём
+
+443  00:15:12,480 --> 00:15:14,959
+EN: output hose here, so another blue one
+RU: выходной шланг, ещё один синий.
+
+444  00:15:14,959 --> 00:15:16,920
+EN: here. Look, I would probably cut the
+RU: Я бы, наверное, укоротил
+
+445  00:15:16,920 --> 00:15:18,640
+EN: hoses, so they're a little bit shorter.
+RU: шланги.
+
+446  00:15:18,640 --> 00:15:20,000
+EN: But look, just for the demo, I'm just
+RU: Но для демонстрации
+
+447  00:15:20,000 --> 00:15:21,160
+EN: going to leave the full length that we
+RU: оставлю их полной длины,
+
+448  00:15:21,160 --> 00:15:23,240
+EN: sell them on the website. So, as you
+RU: как мы их продаём.
+
+449  00:15:23,240 --> 00:15:25,480
+EN: can see, it comes out of this output,
+RU: Гликоль выходит отсюда,
+
+450  00:15:25,480 --> 00:15:27,520
+EN: comes down this pressurized line, goes
+RU: идёт по линии под давлением,
+
+451  00:15:27,520 --> 00:15:29,920
+EN: through the glycol controller, and then
+RU: через гликолевый контроллер
+
+452  00:15:29,920 --> 00:15:33,079
+EN: we have it into the glycol jacket. So,
+RU: и поступает в рубашку.
+
+453  00:15:33,079 --> 00:15:34,600
+EN: one thing I should also say, whenever
+RU: И ещё важный момент.
+
+454  00:15:34,600 --> 00:15:36,440
+EN: you're filling a glycol jacket, whether
+RU: Когда заполняете рубашку,
+
+455  00:15:36,440 --> 00:15:38,480
+EN: it's this type of jacket or any type of
+RU: неважно, такую или любую другую
+
+456  00:15:38,480 --> 00:15:41,040
+EN: fermenter, you always fill
+RU: у ферментера, всегда заливайте
+
+457  00:15:41,040 --> 00:15:42,680
+EN: into the bottom of the jacket first cuz
+RU: снизу рубашки,
+
+458  00:15:42,680 --> 00:15:44,240
+EN: you want to push all the bubbles out of
+RU: чтобы вытеснить из рубашки
+
+459  00:15:44,240 --> 00:15:46,440
+EN: the jacket. So, that's kind of like
+RU: все пузырьки воздуха.
+
+460  00:15:46,440 --> 00:15:47,440
+EN: for most of you guys, that'll
+RU: Большинству из вас
+
+461  00:15:47,440 --> 00:15:49,800
+EN: probably be obvious. So, I plug that in
+RU: это и так ясно. Подключаю
+
+462  00:15:49,800 --> 00:15:51,959
+EN: like that and then you can see the
+RU: вот так, и видно,
+
+463  00:15:51,959 --> 00:15:53,480
+EN: glycol's coming into the base of the
+RU: как гликоль идёт в низ
+
+464  00:15:53,480 --> 00:15:57,760
+EN: jacket and then I get the red hose here.
+RU: рубашки. Дальше красный шланг.
+
+465  00:15:57,760 --> 00:15:58,920
+EN: Okay, as you can see, that's the red one
+RU: Вот он, красный.
+
+466  00:15:58,920 --> 00:16:00,480
+EN: there. And what I do is plug that in the
+RU: Его я подключаю
+
+467  00:16:00,480 --> 00:16:02,680
+EN: top of the jacket and that is going to
+RU: к верху рубашки,
+
+468  00:16:02,680 --> 00:16:05,600
+EN: allow the bubbles to come out of that
+RU: чтобы воздух выходил
+
+469  00:16:05,600 --> 00:16:08,240
+EN: jacket, so the jacket completely fills.
+RU: и рубашка заполнялась полностью.
+
+470  00:16:08,240 --> 00:16:10,000
+EN: That way I'm getting the maximum thermal
+RU: Так теплообмен
+
+471  00:16:10,000 --> 00:16:11,839
+EN: transfer.
+RU: максимальный.
+
+472  00:16:11,839 --> 00:16:14,480
+EN: And the return line, just plug into the
+RU: А обратную линию подключаем
+
+473  00:16:14,480 --> 00:16:16,839
+EN: chiller like that. Now, depending on
+RU: к охладителю. В зависимости
+
+474  00:16:16,839 --> 00:16:18,800
+EN: your setup, you may also want to put in
+RU: от схемы можно поставить
+
+475  00:16:18,800 --> 00:16:20,880
+EN: elbows here. If this is coming out and
+RU: здесь уголки. Если шланг выходит
+
+476  00:16:20,880 --> 00:16:22,920
+EN: going out like an angle, that'll help
+RU: под углом, это поможет
+
+477  00:16:22,920 --> 00:16:24,240
+EN: prevent, you know, your hoses from
+RU: не дать шлангам
+
+478  00:16:24,240 --> 00:16:25,959
+EN: potentially kinking, slowing the flow
+RU: перегнуться и замедлить поток.
+
+479  00:16:25,959 --> 00:16:27,560
+EN: down a little bit. Look, it's generally
+RU: Обычно
+
+480  00:16:27,560 --> 00:16:28,959
+EN: not too much of an issue cuz once it's
+RU: это не проблема: под давлением
+
+481  00:16:28,959 --> 00:16:30,520
+EN: under pressure, it kind of holds those
+RU: шланги
+
+482  00:16:30,520 --> 00:16:32,880
+EN: tubes open. But another device we've
+RU: не пережимаются. Но у нас есть
+
+483  00:16:32,880 --> 00:16:34,920
+EN: also got is this type of device here.
+RU: и вот такое приспособление.
+
+484  00:16:34,920 --> 00:16:36,160
+EN: This is actually quite handy for
+RU: Оно очень удобно
+
+485  00:16:36,160 --> 00:16:38,120
+EN: brewing, but this is kind of like an
+RU: в пивоварении. Это фиксатор
+
+486  00:16:38,120 --> 00:16:41,160
+EN: elbow hose support. So, what you can do
+RU: изгиба шланга.
+
+487  00:16:41,160 --> 00:16:43,720
+EN: is let's say I've got this hose and it's
+RU: Допустим, шланг
+
+488  00:16:43,720 --> 00:16:46,640
+EN: bending on quite a sharp angle. What you
+RU: изгибается под острым углом.
+
+489  00:16:46,640 --> 00:16:48,640
+EN: can do is actually put one of these
+RU: Тогда можно надеть
+
+490  00:16:48,640 --> 00:16:51,400
+EN: around the hose like that.
+RU: такой фиксатор на шланг.
+
+491  00:16:51,400 --> 00:16:54,600
+EN: And that will prevent that hose from
+RU: Он не даст шлангу
+
+492  00:16:54,600 --> 00:16:56,720
+EN: kinking cuz it supports both sides of
+RU: перегнуться: он держит
+
+493  00:16:56,720 --> 00:16:58,880
+EN: the hose, as you can see. The
+RU: шланг с обеих сторон, как видите.
+
+494  00:16:58,880 --> 00:17:00,440
+EN: other beautiful thing about
+RU: Ещё одно достоинство
+
+495  00:17:00,440 --> 00:17:01,800
+EN: this bracket, you can
+RU: этого кронштейна: его можно
+
+496  00:17:01,800 --> 00:17:04,240
+EN: also lock it onto something. So, if it's
+RU: прикрепить к чему-нибудь. Если шланг
+
+497  00:17:04,240 --> 00:17:06,800
+EN: traveling over an edge of a table or
+RU: проходит через край стола,
+
+498  00:17:06,800 --> 00:17:08,640
+EN: something, you can sort of mount this to
+RU: можно закрепить фиксатор
+
+499  00:17:08,640 --> 00:17:10,560
+EN: the edge of the table, wind this and
+RU: на краю стола, закрутить
+
+500  00:17:10,560 --> 00:17:12,000
+EN: crank it down. So, that's a part you'll
+RU: и затянуть. Эта деталь
+
+501  00:17:12,000 --> 00:17:14,679
+EN: find on our website very soon as well.
+RU: скоро появится у нас на сайте.
+
+502  00:17:14,679 --> 00:17:16,640
+EN: Most of our competitors will simply use
+RU: Большинство конкурентов просто ставят
+
+503  00:17:16,640 --> 00:17:18,160
+EN: some type of temp controller which
+RU: контроллер температуры,
+
+504  00:17:18,160 --> 00:17:20,120
+EN: cycles pumps on and off. And that's what
+RU: который включает и выключает насосы.
+
+505  00:17:20,120 --> 00:17:22,480
+EN: we've done in the past, too. Now, that's
+RU: Раньше мы делали так же.
+
+506  00:17:22,480 --> 00:17:25,000
+EN: very easy to mechanically sort out and
+RU: Это очень просто
+
+507  00:17:25,000 --> 00:17:27,040
+EN: set up. But the reason why we wanted to
+RU: собрать и настроить.
+
+508  00:17:27,040 --> 00:17:29,040
+EN: set up the glycol controller because it
+RU: Но мы сделали гликолевый контроллер,
+
+509  00:17:29,040 --> 00:17:30,520
+EN: was really more advanced than having
+RU: потому что это куда продвинутее,
+
+510  00:17:30,520 --> 00:17:32,600
+EN: pumps turn on off on and off. Firstly, a
+RU: чем просто включать насосы. Во-первых,
+
+511  00:17:32,600 --> 00:17:34,720
+EN: lot of the centrifugal pumps like this,
+RU: многие центробежные насосы
+
+512  00:17:34,720 --> 00:17:36,120
+EN: when they turn on and off, they don't
+RU: вроде этого при выключении
+
+513  00:17:36,120 --> 00:17:37,840
+EN: shut the flow down completely. They
+RU: не перекрывают поток полностью.
+
+514  00:17:37,840 --> 00:17:40,280
+EN: simply shut an impeller turning. So, you
+RU: Просто перестаёт крутиться крыльчатка.
+
+515  00:17:40,280 --> 00:17:42,600
+EN: can actually end up getting back flow or
+RU: Может возникнуть обратный поток,
+
+516  00:17:42,600 --> 00:17:44,360
+EN: the jacket draining out into the tank,
+RU: рубашка стечёт в бак,
+
+517  00:17:44,360 --> 00:17:46,120
+EN: for instance. Or you can end up with
+RU: например.
+
+518  00:17:46,120 --> 00:17:49,160
+EN: just naturally a thermal cycle happening
+RU: Или возникнет естественная циркуляция:
+
+519  00:17:49,160 --> 00:17:51,160
+EN: where, you know, it's basically entering
+RU: гликоль сам заходит
+
+520  00:17:51,160 --> 00:17:52,960
+EN: into the jacket and returning back to
+RU: в рубашку и возвращается
+
+521  00:17:52,960 --> 00:17:54,960
+EN: the tank, you know, further chilling it
+RU: в бак, продолжая охлаждать
+
+522  00:17:54,960 --> 00:17:56,400
+EN: tank down and overshooting that
+RU: ёмкость и проскакивая
+
+523  00:17:56,400 --> 00:17:58,040
+EN: temperature on a set. So, that's the
+RU: заданную температуру.
+
+524  00:17:58,040 --> 00:17:59,800
+EN: first thing. When you've got a pinch
+RU: Это первое. А пережимной
+
+525  00:17:59,800 --> 00:18:01,040
+EN: valve like this on the glycol
+RU: клапан на гликолевом
+
+526  00:18:01,040 --> 00:18:03,760
+EN: controller, it actually shuts down on
+RU: контроллере пережимает
+
+527  00:18:03,760 --> 00:18:06,240
+EN: the tube itself, forcing the flow to go
+RU: саму трубку, и поток
+
+528  00:18:06,240 --> 00:18:08,560
+EN: completely off. Now, the other benefit
+RU: полностью прекращается. Второе преимущество
+
+529  00:18:08,560 --> 00:18:11,440
+EN: of the RAPT glycol controller is you've
+RU: гликолевого контроллера RAPT —
+
+530  00:18:11,440 --> 00:18:14,480
+EN: got PID control. Now, I think PIDs are a
+RU: ПИД-регулирование. Вообще ПИД, по-моему,
+
+531  00:18:14,480 --> 00:18:15,920
+EN: waste of time in a lot of other
+RU: во многих других задачах
+
+532  00:18:15,920 --> 00:18:17,679
+EN: applications in brewing. A lot of home
+RU: пивоварения бесполезен. Многие
+
+533  00:18:17,679 --> 00:18:19,760
+EN: brewers talk about it in, you know,
+RU: домашние пивовары говорят о нём,
+
+534  00:18:19,760 --> 00:18:22,040
+EN: actually, you know, mashing temperatures
+RU: например, для температуры затирания
+
+535  00:18:22,040 --> 00:18:23,880
+EN: and stuff like that. And honestly, a lot
+RU: и тому подобного. И, честно,
+
+536  00:18:23,880 --> 00:18:26,280
+EN: of the time, it is more trouble than
+RU: часто возни с ним больше,
+
+537  00:18:26,280 --> 00:18:28,120
+EN: what it's worth. However, when it comes
+RU: чем пользы. Но с гликолем
+
+538  00:18:28,120 --> 00:18:29,960
+EN: to glycol, I don't think that's the
+RU: это, по-моему, не так.
+
+539  00:18:29,960 --> 00:18:32,640
+EN: case. My opinion with glycol is PID is
+RU: С гликолем ПИД
+
+540  00:18:32,640 --> 00:18:35,120
+EN: quite useful because the volume of the
+RU: весьма полезен, потому что объём
+
+541  00:18:35,120 --> 00:18:38,120
+EN: glycol jacket is often quite substantial
+RU: рубашки часто довольно большой
+
+542  00:18:38,120 --> 00:18:40,080
+EN: compared to the volume of the liquid
+RU: по сравнению с объёмом жидкости
+
+543  00:18:40,080 --> 00:18:42,159
+EN: inside the fermenter. So, if you've got
+RU: в ферментере. Допустим,
+
+544  00:18:42,159 --> 00:18:44,600
+EN: glycol sitting at, let's say,
+RU: гликоль охлаждён
+
+545  00:18:44,600 --> 00:18:47,919
+EN: you know, -2 or -3°, if you have even
+RU: до −2 или −3°.
+
+546  00:18:47,919 --> 00:18:49,960
+EN: like a few liters of that glycol go
+RU: Даже несколько литров такого гликоля
+
+547  00:18:49,960 --> 00:18:51,960
+EN: around into a jacket or go into a, you
+RU: в рубашке
+
+548  00:18:51,960 --> 00:18:53,480
+EN: know, big large fermenter jacket or
+RU: большого ферментера
+
+549  00:18:53,480 --> 00:18:55,480
+EN: whatever, you can easily overshoot that
+RU: легко дадут проскок
+
+550  00:18:55,480 --> 00:18:57,560
+EN: temperature. That'll cool the yeast down
+RU: температуры. Дрожжи переохладятся,
+
+551  00:18:57,560 --> 00:18:59,280
+EN: a little bit too much and it can take
+RU: и иногда
+
+552  00:18:59,280 --> 00:19:01,080
+EN: quite a while sometimes for it to heat
+RU: нагреваться обратно они будут долго,
+
+553  00:19:01,080 --> 00:19:02,760
+EN: back up again, especially if you don't
+RU: особенно если, кроме гликоля,
+
+554  00:19:02,760 --> 00:19:05,440
+EN: have heating as well as glycol. So, it
+RU: нет нагрева.
+
+555  00:19:05,440 --> 00:19:06,919
+EN: is a bit of a problem overshooting
+RU: Проскок температуры —
+
+556  00:19:06,919 --> 00:19:08,919
+EN: temperature. So, the PID function on the
+RU: это проблема. Поэтому ПИД
+
+557  00:19:08,919 --> 00:19:10,720
+EN: glycol controller is kind of nice and
+RU: на гликолевом контроллере очень кстати.
+
+558  00:19:10,720 --> 00:19:12,320
+EN: the pinch valve, unlike just turning a
+RU: А пережимной клапан, в отличие
+
+559  00:19:12,320 --> 00:19:13,919
+EN: pump on and off completely on or
+RU: от простого включения
+
+560  00:19:13,919 --> 00:19:15,640
+EN: completely off, the pinch valve can
+RU: и выключения насоса,
+
+561  00:19:15,640 --> 00:19:18,080
+EN: gradually slow the flow down by pinching
+RU: может плавно уменьшать поток,
+
+562  00:19:18,080 --> 00:19:21,120
+EN: down on that tube and then gradually let
+RU: пережимая трубку, и пропускать
+
+563  00:19:21,120 --> 00:19:23,200
+EN: less and less glycol run through the
+RU: всё меньше гликоля
+
+564  00:19:23,200 --> 00:19:24,520
+EN: jacket itself. So, that's the other
+RU: через рубашку. Это ещё один плюс.
+
+565  00:19:24,520 --> 00:19:26,320
+EN: thing. Nice thing about the controller
+RU: А ещё у контроллера
+
+566  00:19:26,320 --> 00:19:27,640
+EN: as well, it's got a heads-up display.
+RU: есть информационный дисплей.
+
+567  00:19:27,640 --> 00:19:29,040
+EN: So, if you're using a device like the
+RU: Если вы используете
+
+568  00:19:29,040 --> 00:19:30,800
+EN: Pill, then you can have the Pill sitting
+RU: RAPT Pill, он может плавать
+
+569  00:19:30,800 --> 00:19:32,760
+EN: in the fermenter and the Pill can then
+RU: в ферментере и передавать
+
+570  00:19:32,760 --> 00:19:34,320
+EN: feed data to the controller and you can
+RU: данные на контроллер,
+
+571  00:19:34,320 --> 00:19:36,560
+EN: see the gravity directly on the screen
+RU: и плотность видна прямо на экране
+
+572  00:19:36,560 --> 00:19:38,240
+EN: of the glycol controller. Kind of really
+RU: гликолевого контроллера.
+
+573  00:19:38,240 --> 00:19:39,919
+EN: nice. I love that heads-up display
+RU: Очень удобно. Обожаю этот дисплей.
+
+574  00:19:39,919 --> 00:19:41,760
+EN: feature. Be able to see the temperature,
+RU: Видно температуру,
+
+575  00:19:41,760 --> 00:19:43,440
+EN: you know, how many days in, the gravity
+RU: сколько дней идёт брожение,
+
+576  00:19:43,440 --> 00:19:45,000
+EN: velocity, so you know how fast it's
+RU: скорость падения плотности
+
+577  00:19:45,000 --> 00:19:47,040
+EN: coming down and all that type of stuff.
+RU: и всё такое прочее.
+
+578  00:19:47,040 --> 00:19:48,600
+EN: Now, the other benefit of the glycol
+RU: Ещё одно преимущество
+
+579  00:19:48,600 --> 00:19:50,919
+EN: controller is the interconnectivity of it
+RU: гликолевого контроллера — связь
+
+580  00:19:50,919 --> 00:19:53,960
+EN: with also the RAPT Bluetooth
+RU: с охладителем RAPT
+
+581  00:19:53,960 --> 00:19:55,720
+EN: glycol chiller. So, if you've got a
+RU: с Bluetooth. Гликолевый контроллер
+
+582  00:19:55,720 --> 00:19:57,800
+EN: glycol controller, what it can do is
+RU: может
+
+583  00:19:57,800 --> 00:19:59,520
+EN: pick up on the Bluetooth signal this is
+RU: ловить Bluetooth-сигнал
+
+584  00:19:59,520 --> 00:20:01,240
+EN: putting out, and it can see what
+RU: охладителя и видеть,
+
+585  00:20:01,240 --> 00:20:03,360
+EN: temperature that glycol is at. So, if
+RU: какая температура у гликоля.
+
+586  00:20:03,360 --> 00:20:05,680
+EN: that temperature of the glycol is higher
+RU: Если гликоль теплее
+
+587  00:20:05,680 --> 00:20:07,040
+EN: than the target temperature you're
+RU: целевой температуры,
+
+588  00:20:07,040 --> 00:20:08,800
+EN: trying to take, you know, make the
+RU: которую вы хотите получить
+
+589  00:20:08,800 --> 00:20:11,800
+EN: fermenter, the glycol valve or the pinch
+RU: в ферментере,
+
+590  00:20:11,800 --> 00:20:14,400
+EN: valve here will remain closed. So, that
+RU: пережимной клапан останется закрытым.
+
+591  00:20:14,400 --> 00:20:16,440
+EN: can be a situation where let's say I've
+RU: Например,
+
+592  00:20:16,440 --> 00:20:19,120
+EN: got a fermenter already hooked up to the
+RU: один ферментер уже подключён
+
+593  00:20:19,120 --> 00:20:20,640
+EN: glycol chiller and that's sitting at,
+RU: к охладителю и стоит
+
+594  00:20:20,640 --> 00:20:22,920
+EN: let's say, nicely at -1 or I'm crash
+RU: на −1, или я делаю
+
+595  00:20:22,920 --> 00:20:24,360
+EN: chilling it or something like that at -1
+RU: колд крашинг при −1,
+
+596  00:20:24,360 --> 00:20:26,760
+EN: or whatever, and that's nice and cold.
+RU: и там уже холодно.
+
+597  00:20:26,760 --> 00:20:28,720
+EN: Then I've also got a second fermenter
+RU: А ещё есть второй ферментер
+
+598  00:20:28,720 --> 00:20:31,160
+EN: here, which has got hot wort in it.
+RU: с горячим суслом.
+
+599  00:20:31,160 --> 00:20:32,360
+EN: Let's say I've just had a brew day,
+RU: Скажем, я только что сварил пиво
+
+600  00:20:32,360 --> 00:20:35,520
+EN: filled it up with 35°. If I plug in, you
+RU: и залил сусло 35°. Если подключить
+
+601  00:20:35,520 --> 00:20:38,720
+EN: know, this fermenter, that 35° heat will
+RU: этот ферментер, тепло 35°
+
+602  00:20:38,720 --> 00:20:40,800
+EN: go into that glycol bath, it'll heat
+RU: уйдёт в бак с гликолем,
+
+603  00:20:40,800 --> 00:20:43,160
+EN: that bath up, and then that hot bath of
+RU: нагреет его,
+
+604  00:20:43,160 --> 00:20:45,640
+EN: glycol will essentially, you know, cycle
+RU: и тёплый гликоль пойдёт
+
+605  00:20:45,640 --> 00:20:47,600
+EN: into this fermenter and start warming up
+RU: в первый ферментер и начнёт
+
+606  00:20:47,600 --> 00:20:49,440
+EN: this fermenter, which is exactly what I
+RU: его нагревать, а это ровно то,
+
+607  00:20:49,440 --> 00:20:51,800
+EN: don't want to do. So, the beautiful
+RU: чего я не хочу. Вся прелесть
+
+608  00:20:51,800 --> 00:20:53,720
+EN: thing about this is because it can see
+RU: в том, что контроллер видит
+
+609  00:20:53,720 --> 00:20:55,880
+EN: that temperature in the bath, it can
+RU: температуру в баке
+
+610  00:20:55,880 --> 00:20:58,760
+EN: shut the flow down, let the glycol
+RU: и может перекрыть поток, дать
+
+611  00:20:58,760 --> 00:21:00,400
+EN: chiller basically chill this
+RU: охладителю сначала охладить
+
+612  00:21:00,400 --> 00:21:01,760
+EN: fermenter down first, bring the
+RU: этот ферментер, снизить
+
+613  00:21:01,760 --> 00:21:03,240
+EN: temperature of the glycol and the
+RU: температуру гликоля
+
+614  00:21:03,240 --> 00:21:05,600
+EN: fermenter down. Once it catches up, it
+RU: и ферментера. Когда охладитель справится,
+
+615  00:21:05,600 --> 00:21:07,640
+EN: can say, "Yep, you're on top of it. Now,
+RU: контроллер решит: «Отлично, справился».
+
+616  00:21:07,640 --> 00:21:09,400
+EN: once the glycol is cold, start sending
+RU: Как только гликоль остынет, контроллер
+
+617  00:21:09,400 --> 00:21:11,160
+EN: it back to this fermenter to maintain
+RU: снова пустит его в этот ферментер,
+
+618  00:21:11,160 --> 00:21:12,960
+EN: the temperature in this one." So, look,
+RU: чтобы держать температуру.
+
+619  00:21:12,960 --> 00:21:14,960
+EN: an awesome level of connectivity.
+RU: Потрясающий уровень связи.
+
+620  00:21:14,960 --> 00:21:17,120
+EN: There's very few systems that do this.
+RU: Так умеют очень немногие системы.
+
+621  00:21:17,120 --> 00:21:19,000
+EN: On a commercial scale, usually if you
+RU: На коммерческом уровне
+
+622  00:21:19,000 --> 00:21:21,040
+EN: want this level of interconnectivity,
+RU: за такую связь
+
+623  00:21:21,040 --> 00:21:22,760
+EN: you have to pay in the many tens of
+RU: придётся заплатить
+
+624  00:21:22,760 --> 00:21:24,400
+EN: thousands, they'll often hit you up with
+RU: десятки тысяч, а сверху часто
+
+625  00:21:24,400 --> 00:21:25,960
+EN: a very expensive
+RU: берут ещё и очень
+
+626  00:21:25,960 --> 00:21:27,920
+EN: you know, subscription fee as well for
+RU: дорогую подписку
+
+627  00:21:27,920 --> 00:21:29,480
+EN: the type of software to do that type of
+RU: на софт для подобных задач.
+
+628  00:21:29,480 --> 00:21:31,120
+EN: stuff. But with the RAPT platform, you
+RU: А с платформой RAPT
+
+629  00:21:31,120 --> 00:21:32,840
+EN: know, essentially these parts are a
+RU: эти устройства стоят
+
+630  00:21:32,840 --> 00:21:34,880
+EN: bargain. Now, this type of
+RU: копейки. Поэтому, уверен,
+
+631  00:21:34,880 --> 00:21:36,960
+EN: functionality, I'm sure for that reason
+RU: такие функции
+
+632  00:21:36,960 --> 00:21:39,120
+EN: will get picked up by a lot of large
+RU: возьмут на вооружение многие
+
+633  00:21:39,120 --> 00:21:40,800
+EN: brewers. In fact, we are in the process
+RU: крупные пивоварни. Мы и сами сейчас
+
+634  00:21:40,800 --> 00:21:42,040
+EN: starting a large brewery ourselves
+RU: открываем большую пивоварню
+
+635  00:21:42,040 --> 00:21:44,480
+EN: called Black Magic, and because of that
+RU: Black Magic, и поэтому
+
+636  00:21:44,480 --> 00:21:46,440
+EN: we thought we'd also
+RU: решили сделать
+
+637  00:21:46,440 --> 00:21:49,120
+EN: have upgrade kits. So, instead of using
+RU: комплекты для апгрейда. Вместо
+
+638  00:21:49,120 --> 00:21:50,880
+EN: this small pinch valve, which only fits
+RU: маленького пережимного клапана под шланг
+
+639  00:21:50,880 --> 00:21:52,920
+EN: a half-inch hose in here, you can also
+RU: в полдюйма можно
+
+640  00:21:52,920 --> 00:21:55,080
+EN: plug this type of large valve. So, this
+RU: подключить вот такой большой клапан.
+
+641  00:21:55,080 --> 00:21:56,320
+EN: has got a 1-in
+RU: Тут резьба 1 дюйм
+
+642  00:21:56,320 --> 00:21:57,760
+EN: stainless steel
+RU: из нержавеющей стали,
+
+643  00:21:57,760 --> 00:21:59,800
+EN: you know, female thread on either side.
+RU: внутренняя, с обеих сторон.
+
+644  00:21:59,800 --> 00:22:01,480
+EN: What you can do is plug this in. So,
+RU: Подключаете его:
+
+645  00:22:01,480 --> 00:22:03,760
+EN: unplug this one on this display, plug
+RU: отключаете этот от контроллера,
+
+646  00:22:03,760 --> 00:22:05,880
+EN: this in, and then you can have this
+RU: подключаете этот —
+
+647  00:22:05,880 --> 00:22:08,520
+EN: control large amounts of glycol flow
+RU: и он управляет большим потоком гликоля
+
+648  00:22:08,520 --> 00:22:10,840
+EN: into, you know, 10,000 L
+RU: в ёмкости на 10 000 л,
+
+649  00:22:10,840 --> 00:22:13,440
+EN: you know, 100 hL tanks for instance.
+RU: то есть на 100 гектолитров.
+
+650  00:22:13,440 --> 00:22:14,960
+EN: So, look, you can expand this
+RU: Так что функциональность
+
+651  00:22:14,960 --> 00:22:16,679
+EN: functionality even though, you know,
+RU: можно расширить.
+
+652  00:22:16,679 --> 00:22:19,000
+EN: we're mass producing this for, you know,
+RU: Хотя мы выпускаем это серийно
+
+653  00:22:19,000 --> 00:22:21,080
+EN: small customers, you can easily upgrade
+RU: для небольших пивоварен, всё легко
+
+654  00:22:21,080 --> 00:22:22,920
+EN: it to, you know, commercial size tanks
+RU: масштабировать до коммерческих ёмкостей,
+
+655  00:22:22,920 --> 00:22:24,800
+EN: as well if you really wanted to. It's
+RU: если захотите. Клапан
+
+656  00:22:24,800 --> 00:22:27,600
+EN: basically plugs it in, and we've got a
+RU: просто подключается, а внутри
+
+657  00:22:27,600 --> 00:22:29,560
+EN: essentially a digital servo drive in
+RU: у него цифровой сервопривод,
+
+658  00:22:29,560 --> 00:22:31,240
+EN: here, which also can talk to the
+RU: который тоже общается
+
+659  00:22:31,240 --> 00:22:33,760
+EN: controller as well.
+RU: с контроллером.
+
+660  00:22:33,760 --> 00:22:35,800
+EN: And lastly, one of the other benefits of
+RU: И последнее преимущество
+
+661  00:22:35,800 --> 00:22:38,120
+EN: using a glycol controller is, of course,
+RU: гликолевого контроллера — конечно,
+
+662  00:22:38,120 --> 00:22:40,360
+EN: this heating output here. So, it is
+RU: выход на нагрев.
+
+663  00:22:40,360 --> 00:22:42,640
+EN: quite handy to have an AC outlet right
+RU: Очень удобно, когда розетка
+
+664  00:22:42,640 --> 00:22:44,360
+EN: next to where the fermenter is. Now,
+RU: прямо рядом с ферментером.
+
+665  00:22:44,360 --> 00:22:46,720
+EN: typically in the past, if you had, for
+RU: Раньше, если у вас был,
+
+666  00:22:46,720 --> 00:22:48,840
+EN: instance, a G20 or G40 or one of our
+RU: например, G20, G40
+
+667  00:22:48,840 --> 00:22:51,000
+EN: competitors' chillers, they'll have the,
+RU: или охладитель конкурентов,
+
+668  00:22:51,000 --> 00:22:52,760
+EN: you know, the temp controller inside
+RU: контроллер температуры стоял
+
+669  00:22:52,760 --> 00:22:55,160
+EN: the, you know, inside the glycol housing
+RU: в корпусе охладителя.
+
+670  00:22:55,160 --> 00:22:56,960
+EN: here. And if that's a long way from the
+RU: А если тот далеко
+
+671  00:22:56,960 --> 00:22:58,920
+EN: fermenter, firstly, it may not be
+RU: от ферментера, во-первых,
+
+672  00:22:58,920 --> 00:23:01,320
+EN: convenient to, you know, run cable all
+RU: тянуть кабель через всё помещение
+
+673  00:23:01,320 --> 00:23:02,560
+EN: the way, but the other thing is the
+RU: неудобно, а во-вторых,
+
+674  00:23:02,560 --> 00:23:04,880
+EN: controllers often weren't even capable
+RU: контроллеры часто вообще не позволяли
+
+675  00:23:04,880 --> 00:23:06,880
+EN: or weren't easily upgradeable to plug
+RU: или не давали легко
+
+676  00:23:06,880 --> 00:23:08,840
+EN: heating into the same controller. So, we
+RU: подключить к ним нагрев. Поэтому
+
+677  00:23:08,840 --> 00:23:10,840
+EN: had some customers where they would use
+RU: некоторые покупатели использовали
+
+678  00:23:10,840 --> 00:23:13,160
+EN: the controller on the glycol chiller to
+RU: контроллер на охладителе
+
+679  00:23:13,160 --> 00:23:15,040
+EN: have the glycol flow, and then they
+RU: для подачи гликоля,
+
+680  00:23:15,040 --> 00:23:16,360
+EN: would have a separate controller for
+RU: а для нагрева ставили
+
+681  00:23:16,360 --> 00:23:18,640
+EN: heating. That obviously becomes a real
+RU: отдельный контроллер.
+
+682  00:23:18,640 --> 00:23:20,480
+EN: pain in the bum because then you have to
+RU: Это сплошная морока: приходится
+
+683  00:23:20,480 --> 00:23:22,760
+EN: set both temp controllers, and then
+RU: настраивать оба контроллера,
+
+684  00:23:22,760 --> 00:23:23,800
+EN: if you have them set slightly
+RU: и если настройки чуть
+
+685  00:23:23,800 --> 00:23:25,040
+EN: differently or if the probes in
+RU: отличаются, датчики стоят
+
+686  00:23:25,040 --> 00:23:27,080
+EN: different positions or you have the
+RU: в разных местах
+
+687  00:23:27,080 --> 00:23:28,800
+EN: calibration a little bit different, you
+RU: или калибровка немного разная,
+
+688  00:23:28,800 --> 00:23:30,160
+EN: can end up with a situation where you're
+RU: может получиться так,
+
+689  00:23:30,160 --> 00:23:32,000
+EN: heating and then instantly after heating
+RU: что как только нагрев
+
+690  00:23:32,000 --> 00:23:33,480
+EN: turns off, the cooling turns on and so
+RU: выключается, тут же включается охлаждение,
+
+691  00:23:33,480 --> 00:23:36,360
+EN: forth. So, really having one brain that
+RU: и так далее. Поэтому один «мозг»,
+
+692  00:23:36,360 --> 00:23:38,760
+EN: can take the controls both the heating
+RU: который управляет и нагревом,
+
+693  00:23:38,760 --> 00:23:40,920
+EN: side and the cooling side is the
+RU: и охлаждением, —
+
+694  00:23:40,920 --> 00:23:42,760
+EN: preferable option. So, we've got some
+RU: лучший вариант. У нас есть
+
+695  00:23:42,760 --> 00:23:44,200
+EN: great options for heating which you can
+RU: отличные нагреватели, которые можно
+
+696  00:23:44,200 --> 00:23:45,760
+EN: plug in here. If you're using one of the
+RU: подключить сюда.
+
+697  00:23:45,760 --> 00:23:47,240
+EN: BrewBuilt fermenters, I would recommend
+RU: Для ферментеров BrewBuilt советую
+
+698  00:23:47,240 --> 00:23:48,800
+EN: using one of the Warming Wizard heaters
+RU: нагреватель Warming Wizard,
+
+699  00:23:48,800 --> 00:23:51,679
+EN: that go directly into one of the 2-in TC
+RU: который ставится прямо
+
+700  00:23:51,679 --> 00:23:53,440
+EN: holes on your fermenter. If you've got a
+RU: в 2-дюймовый порт TC ферментера.
+
+701  00:23:53,440 --> 00:23:55,200
+EN: fermenter like this, what you can do is
+RU: Для такого ферментера
+
+702  00:23:55,200 --> 00:23:57,080
+EN: using a heating mat, heating wrap,
+RU: подойдёт нагревательный коврик, пояс
+
+703  00:23:57,080 --> 00:23:58,480
+EN: heating pad, you know, we've got
+RU: или подложка, на сайте
+
+704  00:23:58,480 --> 00:23:59,960
+EN: multiple options on that front on the
+RU: их много.
+
+705  00:23:59,960 --> 00:24:02,080
+EN: website. So, you just plug it in here
+RU: Подключаете его сюда
+
+706  00:24:02,080 --> 00:24:03,480
+EN: and then put it either under the
+RU: и кладёте под ферментер
+
+707  00:24:03,480 --> 00:24:05,200
+EN: fermenter, wrap around the outside of
+RU: или оборачиваете ферментер
+
+708  00:24:05,200 --> 00:24:07,200
+EN: the fermenter or something like that.
+RU: снаружи.
+
+709  00:24:07,200 --> 00:24:09,320
+EN: So, there's heaps of options, but having
+RU: Вариантов масса, но когда всё
+
+710  00:24:09,320 --> 00:24:11,440
+EN: certainly one unit here, and then you
+RU: в одном устройстве,
+
+711  00:24:11,440 --> 00:24:13,640
+EN: can set things like,
+RU: можно настроить, например,
+
+712  00:24:13,640 --> 00:24:15,240
+EN: you know, switch mode delay. So, for
+RU: задержку переключения режима.
+
+713  00:24:15,240 --> 00:24:17,960
+EN: instance, let's say if the glycol turns
+RU: Скажем, когда гликоль
+
+714  00:24:17,960 --> 00:24:20,011
+EN: off, it'll go through a 5-minute delay
+RU: отключается, выдерживается пауза 5 минут,
+
+715  00:24:20,011 --> 00:24:22,000
+EN: before it ever tries to turn any
+RU: прежде чем включится
+
+716  00:24:22,000 --> 00:24:23,880
+EN: heating device on. That is quite
+RU: нагреватель. Это довольно
+
+717  00:24:23,880 --> 00:24:25,720
+EN: important and can be quite a large
+RU: важно и может сильно
+
+718  00:24:25,720 --> 00:24:27,216
+EN: energy saving measure, especially
+RU: сэкономить электричество, особенно
+
+719  00:24:27,216 --> 00:24:29,000
+EN: if you get any bounce where it
+RU: если система скачет
+
+720  00:24:29,000 --> 00:24:31,440
+EN: jumps between heating and cooling. Well,
+RU: между нагревом и охлаждением.
+
+721  00:24:31,440 --> 00:24:32,880
+EN: thanks for that, guys. Hope you enjoy
+RU: На этом всё. Надеюсь, вам понравится
+
+722  00:24:32,880 --> 00:24:35,000
+EN: using the RAPT Bluetooth glycol
+RU: Bluetooth гликолевый охладитель RAPT
+
+723  00:24:35,000 --> 00:24:37,041
+EN: chiller and also the RAPT glycol
+RU: и гликолевый контроллер RAPT.
+
+724  00:24:37,041 --> 00:24:39,240
+EN: controller. The combination of
+RU: Вместе они —
+
+725  00:24:39,240 --> 00:24:41,240
+EN: these two are an extremely powerful
+RU: очень мощная связка,
+
+726  00:24:41,240 --> 00:24:43,240
+EN: combination, and I know you guys are
+RU: и я уверен,
+
+727  00:24:43,240 --> 00:24:44,800
+EN: going to love using it as soon as you
+RU: она вам понравится, как только
+
+728  00:24:44,800 --> 00:24:46,720
+EN: give it a crack. Anyway, if you want to
+RU: попробуете. Чтобы быть
+
+729  00:24:46,720 --> 00:24:48,600
+EN: keep in touch with all of the cool stuff
+RU: в курсе всех новинок,
+
+730  00:24:48,600 --> 00:24:50,200
+EN: that's coming out, bottom right hand
+RU: нажмите «Подписаться»
+
+731  00:24:50,200 --> 00:24:51,840
+EN: corner, hit subscribe now. First, it
+RU: в правом нижнем углу. Во-первых,
+
+732  00:24:51,840 --> 00:24:53,880
+EN: really helps us, I really appreciate it,
+RU: это очень нам помогает, спасибо,
+
+733  00:24:53,880 --> 00:24:55,720
+EN: but it means that you'll find out as
+RU: а во-вторых, вы первыми
+
+734  00:24:55,720 --> 00:24:57,347
+EN: soon as all the cool new stuff comes
+RU: узнаете
+
+735  00:24:57,347 --> 00:24:58,600
+EN: out. The other thing you can do
+RU: обо всех новинках. А ещё
+
+736  00:24:58,600 --> 00:25:00,320
+EN: is join our Facebook homebrew community
+RU: вступайте в наше сообщество на Facebook.
+
+737  00:25:00,320 --> 00:25:02,480
+EN: group. So, go to Facebook, search
+RU: Найдите на Facebook
+
+738  00:25:02,480 --> 00:25:04,040
+EN: KegLand Homebrew Community Group, and
+RU: KegLand Homebrew Community Group
+
+739  00:25:04,040 --> 00:25:05,720
+EN: jump on there so you can share tips and
+RU: и делитесь советами
+
+740  00:25:05,720 --> 00:25:07,640
+EN: tricks with all the other customers just
+RU: и хитростями с другими
+
+741  00:25:07,640 --> 00:25:09,320
+EN: like yourself. All right, thanks for
+RU: покупателями, такими как вы. Спасибо
+
+742  00:25:09,320 --> 00:25:13,240
+EN: that, and see you next time. Bye.
+RU: и до встречи. Пока!
