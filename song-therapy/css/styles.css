@@ -928,6 +928,88 @@ footer.note {
   display: none !important;
 }
 
+.module-picker-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.module-picker-card {
+  width: 100%;
+  max-width: 440px;
+}
+
+.module-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.module-picker-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--surface2);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+}
+
+.module-picker-option:hover {
+  border-color: var(--accent-soft);
+  background: var(--surface2);
+}
+
+.module-picker-option strong {
+  font-size: 1.05rem;
+}
+
+.module-picker-option span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.module-picker-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.module-picker-hint code {
+  font-size: 0.75rem;
+}
+
+.module-picker-logout {
+  width: 100%;
+}
+
+.module-active-label {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+body.module-fourteen-evenings .app-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+body.module-fourteen-evenings .theme-panel,
+body.module-fourteen-evenings .song-panel {
+  display: none;
+}
+
 .auth-screen {
   min-height: 100vh;
   display: flex;

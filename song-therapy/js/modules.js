@@ -1,0 +1,122 @@
+import { DAYS as SONG_DAYS, QUICK_MODE as SONG_QUICK, WRITE_REMINDERS as SONG_WRITE } from "./program.js";
+import {
+  DAYS as EVENING_DAYS,
+  QUICK_MODE as EVENING_QUICK,
+  WRITE_REMINDERS as EVENING_WRITE,
+} from "./program-fourteen-evenings.js";
+
+const STORAGE_MODULE_KEY = "therapy-active-module";
+
+/** @typedef {import('./program.js').QUICK_MODE} QuickModeShape */
+
+/**
+ * @type {Array<{
+ *   id: string;
+ *   label: string;
+ *   description: string;
+ *   exportFilePrefix: string;
+ *   exportTitle: string;
+ *   features: { themes: boolean; songs: boolean; songCompiler: boolean };
+ *   days: typeof SONG_DAYS;
+ *   quickMode: QuickModeShape;
+ *   writeReminders: string[];
+ *   quickButtonLabel: string;
+ *   quickButtonTitle: string;
+ *   quickModeBadge: string;
+ *   completeDayLabel: string;
+ * }>}
+ */
+export const MODULE_LIST = [
+  {
+    id: "song-therapy",
+    label: "Песни",
+    description: "14 дней — безопасный вход в письмо песен.",
+    exportFilePrefix: "song-therapy",
+    exportTitle: "Песни и терапия — экспорт",
+    features: { themes: true, songs: true, songCompiler: true },
+    days: SONG_DAYS,
+    quickMode: SONG_QUICK,
+    writeReminders: SONG_WRITE,
+    quickButtonLabel: "Быстрый вход",
+    quickButtonTitle: "Якорь + песня без полного дня",
+    quickModeBadge: "Быстрый вход",
+    completeDayLabel: "День завершён →",
+    quickSessionEmptyHint: "Напиши хотя бы слово настроения или строку песни — тогда сохраним.",
+    quickPanelNoSessions: "Пока нет сохранённых сессий — после песни нажми «Сохранить сессию».",
+    quickPanelHeader: "Сохранённые сессии",
+    quickDraftNote:
+      "Черновик внизу — только для сегодня. Нажми «Сохранить сессию», чтобы убрать в архив и очистить поля.",
+    quickSaveButton: "Сохранить сессию и начать новую",
+    quickSessionSongLabel: "без текста песни",
+  },
+  {
+    id: "fourteen-evenings",
+    label: "14 вечеров",
+    description: "14 вечеров — мягкий доступ к болезненному воспоминанию о школьном буллинге.",
+    exportFilePrefix: "14-vecherov",
+    exportTitle: "14 вечеров — экспорт",
+    features: { themes: false, songs: false, songCompiler: false },
+    days: EVENING_DAYS,
+    quickMode: EVENING_QUICK,
+    writeReminders: EVENING_WRITE,
+    quickButtonLabel: "Короткий вечер",
+    quickButtonTitle: "Якорь + короткая запись без полного дня",
+    quickModeBadge: "Короткий вечер",
+    completeDayLabel: "Вечер завершён →",
+    quickSessionEmptyHint: "Напиши хотя бы слово о теле или строку записи — тогда сохраним.",
+    quickPanelNoSessions: "Пока нет сохранённых сессий — после записи нажми «Сохранить сессию».",
+    quickPanelHeader: "Сохранённые вечера",
+    quickDraftNote:
+      "Черновик внизу — только для сегодня. Нажми «Сохранить сессию», чтобы убрать в архив и очистить поля.",
+    quickSaveButton: "Сохранить сессию и начать новую",
+    quickSessionSongLabel: "(без текста)",
+  },
+];
+
+/** @type {Record<string, (typeof MODULE_LIST)[number]>} */
+export const MODULE_BY_ID = Object.fromEntries(MODULE_LIST.map((m) => [m.id, m]));
+
+export function getModuleFromUrl() {
+  const id = new URLSearchParams(window.location.search).get("module");
+  if (id && MODULE_BY_ID[id]) return id;
+  return null;
+}
+
+export function getStoredModuleId() {
+  const fromUrl = getModuleFromUrl();
+  if (fromUrl) {
+    try {
+      sessionStorage.setItem(STORAGE_MODULE_KEY, fromUrl);
+    } catch {
+      /* ignore */
+    }
+    return fromUrl;
+  }
+  try {
+    const stored = sessionStorage.getItem(STORAGE_MODULE_KEY);
+    if (stored && MODULE_BY_ID[stored]) return stored;
+  } catch {
+    /* ignore */
+  }
+  return null;
+}
+
+export function setStoredModuleId(moduleId) {
+  try {
+    if (moduleId) sessionStorage.setItem(STORAGE_MODULE_KEY, moduleId);
+    else sessionStorage.removeItem(STORAGE_MODULE_KEY);
+  } catch {
+    /* ignore */
+  }
+}
+
+let activeModule = MODULE_BY_ID["song-therapy"];
+
+export function setActiveModule(moduleId) {
+  activeModule = MODULE_BY_ID[moduleId] ?? MODULE_BY_ID["song-therapy"];
+  return activeModule;
+}
+
+export function getActiveModule() {
+  return activeModule;
+}

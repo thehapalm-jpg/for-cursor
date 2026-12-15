@@ -1,10 +1,14 @@
-import { MODULE_ID } from "./constants.js";
 import { translateSyncError } from "./errors-ru.js";
 import { getSupabase, isCloudConfigured } from "./supabase-client.js";
 import { defaultState, migrateState, loadLocalState, saveLocalState, stateHasContent } from "./state.js";
 
+let activeModuleId = "song-therapy";
 let saveTimer = null;
 let onStatusChange = null;
+
+export function setSyncModuleId(moduleId) {
+  activeModuleId = moduleId;
+}
 
 export function setSyncStatusCallback(fn) {
   onStatusChange = fn;
@@ -22,12 +26,12 @@ export async function fetchCloudState(userId) {
     .from("user_module_data")
     .select("data")
     .eq("user_id", userId)
-    .eq("module_id", MODULE_ID)
+    .eq("module_id", activeModuleId)
     .maybeSingle();
 
   if (error) throw error;
   if (!data?.data) return null;
-  return migrateState({ ...defaultState(), ...data.data });
+  return migrateState({ ...defaultState(), ...data.data }, activeModuleId);
 }
 
 export async function pushCloudState(userId, state) {
@@ -37,14 +41,14 @@ export async function pushCloudState(userId, state) {
   const { error } = await supabase.from("user_module_data").upsert(
     {
       user_id: userId,
-      module_id: MODULE_ID,
+      module_id: activeModuleId,
       data: state,
     },
     { onConflict: "user_id,module_id" }
   );
 
   if (error) throw error;
-  saveLocalState(state);
+  saveLocalState(state, activeModuleId);
   setStatus("saved");
 }
 
@@ -65,16 +69,16 @@ export function scheduleCloudSave(userId, state) {
 export async function loadRemoteState(userId) {
   if (!isCloudConfigured()) {
     setStatus("offline", "Облако не настроено");
-    return { state: migrateState(defaultState()), source: "empty" };
+    return { state: migrateState(defaultState(), activeModuleId), source: "empty" };
   }
 
   setStatus("saving", "Загрузка…");
   try {
     const cloud = await fetchCloudState(userId);
-    const local = loadLocalState();
+    const local = loadLocalState(activeModuleId);
 
     if (cloud && stateHasContent(cloud)) {
-      saveLocalState(cloud);
+      saveLocalState(cloud, activeModuleId);
       setStatus("saved");
       return { state: cloud, source: "cloud" };
     }
@@ -91,7 +95,7 @@ export async function loadRemoteState(userId) {
   } catch (err) {
     console.error(err);
     setStatus("error", err.message);
-    const fallback = migrateState(defaultState());
+    const fallback = migrateState(defaultState(), activeModuleId);
     return { state: fallback, source: "error" };
   }
 }
@@ -101,6 +105,6 @@ export async function resetCloudState(userId) {
   if (isCloudConfigured() && userId) {
     await pushCloudState(userId, empty);
   }
-  saveLocalState(empty);
+  saveLocalState(empty, activeModuleId);
   return empty;
 }

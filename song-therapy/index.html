@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow, noarchive" />
-    <meta name="description" content="Безопасное пространство для письма песен — 14 дней с таймером и короткими шагами" />
-    <title>Песня — безопасный вход</title>
+    <meta name="description" content="Безопасные упражнения: 14 дней с таймером, якорем и синхронизацией" />
+    <title>Безопасные упражнения</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <div id="auth-screen" class="auth-screen">
       <div class="auth-card">
-        <h1>Песня — безопасный вход</h1>
+        <h1>Безопасные упражнения</h1>
         <p class="auth-lead">Вход по почте. Данные синхронизируются между устройствами.</p>
         <form id="auth-form">
           <label class="field">
@@ -34,14 +34,26 @@
       </div>
     </div>
 
+    <div id="module-picker-screen" class="module-picker-screen" hidden>
+      <div class="module-picker-card auth-card">
+        <h1>Выбери упражнение</h1>
+        <p class="auth-lead">У каждого модуля свой прогресс в облаке.</p>
+        <div id="module-picker-list" class="module-picker-list"></div>
+        <p class="module-picker-hint">Другу: можно сразу открыть <code>?module=fourteen-evenings</code></p>
+        <button type="button" id="btn-module-picker-logout" class="btn-secondary module-picker-logout">Выйти</button>
+      </div>
+    </div>
+
     <div id="app-shell" hidden>
       <header class="top app-header">
+        <p class="module-active-label" id="module-active-label"></p>
         <span class="badge" id="day-badge">День 1 / 14</span>
         <h1 id="day-title">Карта барьера</h1>
         <p class="goal" id="day-goal"></p>
         <p class="progress-line" id="progress-text"></p>
         <div class="toolbar">
           <span id="sync-status" class="sync-status" title="Синхронизация">●</span>
+          <button type="button" id="btn-change-module" class="btn-secondary">Другое упражнение</button>
           <button type="button" id="btn-quick" title="Якорь + песня без полного дня">Быстрый вход</button>
           <button type="button" id="btn-toggle-themes" class="btn-toggle-themes">Темы</button>
           <button type="button" id="btn-toggle-songs" class="btn-toggle-songs">Песни</button>
