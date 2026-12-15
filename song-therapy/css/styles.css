@@ -1002,13 +1002,20 @@ footer.note {
   text-transform: uppercase;
 }
 
-body.module-fourteen-evenings .app-layout {
-  grid-template-columns: minmax(0, 1fr);
+.app-layout--single {
+  grid-template-columns: minmax(0, 1fr) !important;
 }
 
 body.module-fourteen-evenings .theme-panel,
-body.module-fourteen-evenings .song-panel {
-  display: none;
+body.module-fourteen-evenings .song-panel,
+body.module-fourteen-evenings .mobile-dock {
+  display: none !important;
+}
+
+#song-panel[hidden],
+#theme-panel[hidden],
+.mobile-dock[hidden] {
+  display: none !important;
 }
 
 .auth-screen {

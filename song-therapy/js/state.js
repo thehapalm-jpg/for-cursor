@@ -16,17 +16,30 @@ export function defaultState() {
     fields: {},
     completedDays: [],
     quickSessions: [],
-    quickDraft: { mood: "", song: "" },
+    quickDraft: { mood: "", body: "" },
     songStanzas: [],
   };
 }
 
 export function migrateState(state, moduleId = storageModuleId) {
   if (!state.quickSessions) state.quickSessions = [];
-  if (!state.quickDraft) state.quickDraft = { mood: "", song: "" };
+  if (!state.quickDraft) state.quickDraft = { mood: "", body: "" };
+  if (state.quickDraft.song != null && state.quickDraft.body == null) {
+    state.quickDraft.body = state.quickDraft.song;
+    delete state.quickDraft.song;
+  }
   if (!state.fields) state.fields = {};
   if (!state.completedDays) state.completedDays = [];
   if (!state.songStanzas) state.songStanzas = [];
+
+  state.quickSessions?.forEach((s) => {
+    if (s.song != null && s.body == null) s.body = s.song;
+  });
+
+  if (moduleId === "fourteen-evenings") {
+    state.songStanzas = [];
+    return state;
+  }
 
   if (moduleId !== "song-therapy") {
     return state;
@@ -99,7 +112,8 @@ export function stateHasContent(state) {
   if (state.currentDay > 1) return true;
   if (state.completedDays?.length) return true;
   if (state.quickSessions?.length) return true;
-  if (state.quickDraft?.mood?.trim() || state.quickDraft?.song?.trim()) return true;
+  const draftBody = state.quickDraft?.body?.trim() || state.quickDraft?.song?.trim();
+  if (state.quickDraft?.mood?.trim() || draftBody) return true;
   if (state.songStanzas?.length) return true;
   if (Object.values(state.fields || {}).some((v) => String(v).trim())) return true;
   return false;
@@ -132,17 +146,22 @@ export function setCheckboxValues(state, day, phaseId, fieldId, values) {
 }
 
 export function saveQuickSession(state) {
-  const { mood, song } = state.quickDraft;
-  if (!mood.trim() && !song.trim()) return false;
+  const mood = state.quickDraft.mood ?? "";
+  const body = (state.quickDraft.body ?? state.quickDraft.song ?? "").trim();
+  if (!mood.trim() && !body) return false;
 
   state.quickSessions.unshift({
     id: `q-${Date.now()}`,
     savedAt: new Date().toISOString(),
     mood: mood.trim(),
-    song: song.trim(),
+    body,
   });
-  state.quickDraft = { mood: "", song: "" };
+  state.quickDraft = { mood: "", body: "" };
   return true;
+}
+
+export function getSessionBody(session) {
+  return session.body ?? session.song ?? "";
 }
 
 export function deleteQuickSession(state, sessionId) {
@@ -183,17 +202,17 @@ export function exportAll(state, moduleMeta) {
     state.quickSessions.forEach((s, i) => {
       lines.push(`--- Сессия ${state.quickSessions.length - i} · ${formatSessionDate(s.savedAt)} ---`);
       if (s.mood) lines.push(`Настроение: ${s.mood}`);
-      lines.push(s.song || sessionFallback);
+      lines.push(getSessionBody(s) || sessionFallback);
       lines.push("");
     });
   }
 
   const draftMood = state.quickDraft?.mood?.trim();
-  const draftSong = state.quickDraft?.song?.trim();
-  if (draftMood || draftSong) {
+  const draftBody = (state.quickDraft?.body ?? state.quickDraft?.song ?? "").trim();
+  if (draftMood || draftBody) {
     lines.push(`=== ${quickLabel} — текущий черновик (не сохранён) ===`);
     if (draftMood) lines.push(`Настроение: ${draftMood}`);
-    lines.push(draftSong || "");
+    lines.push(draftBody || "");
     lines.push("");
   }
 

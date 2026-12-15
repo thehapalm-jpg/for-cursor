@@ -16,6 +16,7 @@ import {
   deleteQuickSession,
   formatSessionDate,
   exportAll,
+  getSessionBody,
 } from "./state.js";
 import {
   loadRemoteState,
@@ -43,6 +44,7 @@ export {
   deleteQuickSession,
   formatSessionDate,
   exportAll,
+  getSessionBody,
 };
 
 export function setSyncUI(callback) {

@@ -45,7 +45,7 @@ export const QUICK_MODE = {
           multiline: false,
         },
         {
-          id: "song",
+          id: "journal",
           label: "Запись вечера (мысли, образы, сцены)",
           placeholder: "Обрывки, факты, ощущения…",
           multiline: true,
