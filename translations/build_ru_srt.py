@@ -5,7 +5,8 @@ Usage: python3 translations/build_ru_srt.py translations/<video-dir> <Name>
 
 Reads  <dir>/<Name>_EN.srt and <dir>/ru_lines.json (one string per EN cue).
 Writes <dir>/<Name>_RU.srt (UTF-8), <dir>/<Name>_RU_utf16.srt,
-       <dir>/EN_RU_side_by_side.txt and prints stretches where RU is much longer than EN.
+       <dir>/EN_RU_side_by_side.txt and prints stretches where RU is much longer than EN,
+       cues ending on a dangling function word and cues with unbalanced «» quotes.
 """
 from __future__ import annotations
 
@@ -16,6 +17,12 @@ from pathlib import Path
 
 WINDOW = 5
 MAX_RU_EN_RATIO = 1.35
+DANGLING_WORDS = set(
+    """в во на с со к ко по о об обо от до из за для при через без под над про у перед между
+    и а но или либо что чтобы если когда как потому так то ведь пока же ли бы не ни
+    я он она оно мы вы они его её ее их им ему ей нам вам него неё ней них мой ваш свой
+    этот эта это эти этого который которая которое которые""".split()
+)
 
 
 def parse_srt(text: str) -> list[tuple[int, str, str]]:
@@ -61,6 +68,21 @@ def main() -> None:
     if long_windows:
         print(f"Windows of {WINDOW} cues where RU is >{MAX_RU_EN_RATIO:.2f}x EN (shorten for VO):")
         print("\n".join(long_windows))
+
+    # The last cue is skipped: videos are often cut off mid-sentence.
+    dangling = []
+    for (idx, _, _), ru in list(zip(en_cues, ru_lines))[:-1]:
+        last = ru.split()[-1].strip("«»").lower() if ru.split() else ""
+        if last in DANGLING_WORDS:
+            dangling.append(f"  #{idx}: {ru}")
+    if dangling:
+        print("Cues ending on a preposition/conjunction/particle/pronoun (move it to the next cue):")
+        print("\n".join(dangling))
+
+    unbalanced = [f"  #{idx}: {ru}" for (idx, _, _), ru in zip(en_cues, ru_lines) if ru.count("«") != ru.count("»")]
+    if unbalanced:
+        print("Cues with unbalanced «» quotes:")
+        print("\n".join(unbalanced))
 
 
 if __name__ == "__main__":
