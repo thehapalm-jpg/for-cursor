@@ -10,6 +10,19 @@ export function setSyncModuleId(moduleId) {
   activeModuleId = moduleId;
 }
 
+export function cancelPendingCloudSave() {
+  if (saveTimer) {
+    clearTimeout(saveTimer);
+    saveTimer = null;
+  }
+}
+
+export async function flushCloudSave(userId, state, moduleId = activeModuleId) {
+  cancelPendingCloudSave();
+  if (!isCloudConfigured() || !userId) return;
+  await pushCloudState(userId, state, moduleId);
+}
+
 export function setSyncStatusCallback(fn) {
   onStatusChange = fn;
 }
@@ -34,31 +47,36 @@ export async function fetchCloudState(userId) {
   return migrateState({ ...defaultState(), ...data.data }, activeModuleId);
 }
 
-export async function pushCloudState(userId, state) {
+export async function pushCloudState(userId, state, moduleId = activeModuleId) {
   const supabase = getSupabase();
   if (!supabase) return;
+
+  const payload = { ...state, _moduleId: moduleId };
 
   const { error } = await supabase.from("user_module_data").upsert(
     {
       user_id: userId,
-      module_id: activeModuleId,
-      data: state,
+      module_id: moduleId,
+      data: payload,
     },
     { onConflict: "user_id,module_id" }
   );
 
   if (error) throw error;
-  saveLocalState(state, activeModuleId);
+  saveLocalState(payload, moduleId);
   setStatus("saved");
 }
 
-export function scheduleCloudSave(userId, state) {
+export function scheduleCloudSave(userId, state, moduleId = activeModuleId) {
   if (!isCloudConfigured() || !userId) return;
   setStatus("saving");
-  clearTimeout(saveTimer);
+  cancelPendingCloudSave();
+  const snapshot = state;
   saveTimer = setTimeout(async () => {
+    saveTimer = null;
+    if (moduleId !== activeModuleId) return;
     try {
-      await pushCloudState(userId, state);
+      await pushCloudState(userId, snapshot, moduleId);
     } catch (err) {
       console.error(err);
       setStatus("error", translateSyncError(err));

@@ -24,6 +24,8 @@ import {
   resetCloudState,
   setSyncStatusCallback,
   setSyncModuleId,
+  cancelPendingCloudSave,
+  flushCloudSave,
 } from "./sync.js";
 import { isCloudConfigured } from "./supabase-client.js";
 import {
@@ -52,6 +54,7 @@ export function setSyncUI(callback) {
 }
 
 export function configureModule(moduleId) {
+  cancelPendingCloudSave();
   setActiveModuleConfig(moduleId);
   setStateModuleId(moduleId);
   setSyncModuleId(moduleId);
@@ -69,12 +72,22 @@ export async function loadState() {
   return loadLocalState(moduleId);
 }
 
+export async function flushActiveModuleState(state) {
+  const moduleId = getActiveModule().id;
+  const userId = getUserId();
+  if (isCloudConfigured() && userId) {
+    await flushCloudSave(userId, state, moduleId);
+  } else {
+    saveLocalState(state, moduleId);
+  }
+}
+
 export function saveState(state) {
   const moduleId = getActiveModule().id;
   saveLocalState(state, moduleId);
   const userId = getUserId();
   if (isCloudConfigured() && userId) {
-    scheduleCloudSave(userId, state);
+    scheduleCloudSave(userId, state, moduleId);
   }
 }
 
