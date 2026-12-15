@@ -19,6 +19,7 @@ import {
   deleteQuickSession,
   getSessionBody,
   configureModule,
+  flushActiveModuleState,
   getStoredModuleId,
   setStoredModuleId,
 } from "./storage.js";
@@ -728,8 +729,12 @@ els.btnAboutProgram?.addEventListener("click", () => {
   showOnboarding(true);
 });
 
-els.btnChangeModule?.addEventListener("click", () => {
-  persist();
+els.btnChangeModule?.addEventListener("click", async () => {
+  try {
+    await flushActiveModuleState(state);
+  } catch (err) {
+    console.error(err);
+  }
   stopTimer();
   stopStickyReminders();
   showModulePicker();

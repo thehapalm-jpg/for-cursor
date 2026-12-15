@@ -19,7 +19,28 @@ export function defaultState() {
     quickDraft: { mood: "", body: "" },
     songStanzas: [],
     onboardingSeen: false,
+    _moduleId: null,
   };
+}
+
+function isLikelySongDataInEvenings(state) {
+  const keys = Object.keys(state.fields || {});
+  if (state.songStanzas?.length) return true;
+  if (keys.some((k) => /_(song)$/.test(k) || k.startsWith("d0_"))) return true;
+  const sample = keys
+    .slice(0, 8)
+    .map((k) => state.fields[k])
+    .join(" ");
+  if (/Горацио|думер|сисадмин|таю-таю|песн/i.test(sample)) return true;
+  return false;
+}
+
+function sanitizeWrongModuleState(state, moduleId) {
+  const keptOnboarding = moduleId === "fourteen-evenings" ? Boolean(state.onboardingSeen) : false;
+  const fresh = defaultState();
+  fresh._moduleId = moduleId;
+  if (moduleId === "fourteen-evenings") fresh.onboardingSeen = keptOnboarding;
+  return fresh;
 }
 
 export function migrateState(state, moduleId = storageModuleId) {
@@ -38,9 +59,21 @@ export function migrateState(state, moduleId = storageModuleId) {
     if (s.song != null && s.body == null) s.body = s.song;
   });
 
+  if (state._moduleId && state._moduleId !== moduleId) {
+    return sanitizeWrongModuleState(state, moduleId);
+  }
+
   if (moduleId === "fourteen-evenings") {
     state.songStanzas = [];
+    if (isLikelySongDataInEvenings(state)) {
+      return sanitizeWrongModuleState(state, moduleId);
+    }
+    state._moduleId = "fourteen-evenings";
     return state;
+  }
+
+  if (moduleId === "song-therapy") {
+    state._moduleId = "song-therapy";
   }
 
   if (moduleId !== "song-therapy") {
