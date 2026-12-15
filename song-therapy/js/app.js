@@ -449,7 +449,14 @@ function render() {
   if (!program) return;
 
   const phases = getPhases();
-  const phase = phases[state.phaseIndex];
+  if (!phases.length) return;
+  let phaseIndex = state.phaseIndex;
+  if (phaseIndex < 0 || phaseIndex >= phases.length) {
+    phaseIndex = 0;
+    state.phaseIndex = 0;
+  }
+  const phase = phases[phaseIndex];
+  if (!phase) return;
 
   const mod = getActiveModule();
   if (els.moduleActiveLabel) els.moduleActiveLabel.textContent = mod.label;
@@ -561,19 +568,24 @@ function showModulePicker() {
 async function openModule(moduleId) {
   configureModule(moduleId);
   setStoredModuleId(moduleId);
+  els.modulePickerScreen?.setAttribute("hidden", "");
+  els.appShell?.removeAttribute("hidden");
   try {
     state = await loadState();
   } catch (err) {
     console.error(err);
     state = defaultState();
   }
-  els.modulePickerScreen?.setAttribute("hidden", "");
-  els.appShell?.removeAttribute("hidden");
   applyModuleChrome();
   closeSidePanels();
   stopTimer();
   stopStickyReminders();
-  render();
+  try {
+    render();
+  } catch (err) {
+    console.error(err);
+    alert("Не удалось открыть модуль — обнови страницу. Если повторится, напиши в поддержку.");
+  }
 }
 
 els.btnChangeModule?.addEventListener("click", () => {

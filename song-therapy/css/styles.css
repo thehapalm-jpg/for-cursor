@@ -924,7 +924,8 @@ footer.note {
 }
 
 #auth-screen[hidden],
-#app-shell[hidden] {
+#app-shell[hidden],
+#module-picker-screen[hidden] {
   display: none !important;
 }
 
