@@ -2,7 +2,7 @@ import { initAuth, bindAuthUI, getSession, signOut } from "./auth.js";
 import { translateAuthError } from "./errors-ru.js";
 import { renderSongPanel, updateSongPreview } from "./song-compiler.js";
 import { initThemeGenerator } from "./theme-generator.js";
-import { MODULE_LIST, getActiveModule } from "./modules.js";
+import { getModulesForPicker, getActiveModule } from "./modules.js";
 import {
   loadState,
   saveState,
@@ -17,6 +17,7 @@ import {
   saveQuickSession,
   formatSessionDate,
   deleteQuickSession,
+  getSessionBody,
   configureModule,
   getStoredModuleId,
   setStoredModuleId,
@@ -69,7 +70,19 @@ const els = {
   btnChangeModule: $("#btn-change-module"),
   moduleActiveLabel: $("#module-active-label"),
   appShell: $("#app-shell"),
+  appLayout: $(".app-layout"),
 };
+
+let themeGeneratorReady = false;
+
+function getQuickBodyDraft() {
+  return state.quickDraft?.body ?? state.quickDraft?.song ?? "";
+}
+
+function setQuickBodyDraft(value) {
+  state.quickDraft.body = value;
+  if ("song" in state.quickDraft) delete state.quickDraft.song;
+}
 
 function updateMobileDockState() {
   const themeOpen = els.themePanel?.classList.contains("theme-panel-open");
@@ -233,7 +246,7 @@ function renderQuickHistory() {
       const card = document.createElement("details");
       card.className = "quick-session";
       const num = state.quickSessions.length - index;
-      const preview = session.song.split("\n")[0] || "—";
+      const preview = getSessionBody(session).split("\n")[0] || "—";
       card.innerHTML = `<summary><span class="quick-session-num">#${num}</span> <span class="quick-session-date">${formatSessionDate(session.savedAt)}</span> <span class="quick-session-mood">${session.mood || "без слова"}</span> <span class="quick-session-preview">${preview}</span></summary>`;
       const body = document.createElement("div");
       body.className = "quick-session-body";
@@ -243,7 +256,7 @@ function renderQuickHistory() {
         body.appendChild(moodLine);
       }
       const pre = document.createElement("pre");
-      pre.textContent = session.song || "";
+      pre.textContent = getSessionBody(session);
       body.appendChild(pre);
 
       const delBtn = document.createElement("button");
@@ -337,10 +350,10 @@ function renderFields(phase) {
       ta.rows = 5;
       ta.placeholder = field.placeholder || "";
       if (isQuickWrite) {
-        ta.value = field.id === "mood" ? state.quickDraft.mood : state.quickDraft.song;
+        ta.value = field.id === "mood" ? state.quickDraft.mood : getQuickBodyDraft();
         ta.addEventListener("input", () => {
           if (field.id === "mood") state.quickDraft.mood = ta.value;
-          else state.quickDraft.song = ta.value;
+          else setQuickBodyDraft(ta.value);
           persist();
         });
       } else {
@@ -356,10 +369,10 @@ function renderFields(phase) {
       input.type = "text";
       input.placeholder = field.placeholder || "";
       if (isQuickWrite) {
-        input.value = field.id === "mood" ? state.quickDraft.mood : state.quickDraft.song;
+        input.value = field.id === "mood" ? state.quickDraft.mood : getQuickBodyDraft();
         input.addEventListener("input", () => {
           if (field.id === "mood") state.quickDraft.mood = input.value;
-          else state.quickDraft.song = input.value;
+          else setQuickBodyDraft(input.value);
           persist();
         });
       } else {
@@ -527,18 +540,38 @@ els.btnToggleThemes?.addEventListener("click", toggleThemePanel);
 els.mobileBtnThemes?.addEventListener("click", toggleThemePanel);
 els.mobileBtnSongs?.addEventListener("click", toggleSongPanel);
 
-if (els.themePanel) initThemeGenerator(els.themePanel);
+function ensureThemeGenerator() {
+  if (!getActiveModule().features.themes || !els.themePanel || themeGeneratorReady) return;
+  initThemeGenerator(els.themePanel);
+  themeGeneratorReady = true;
+}
 
 function applyModuleChrome() {
   const mod = getActiveModule();
   document.body.className = `module-${mod.id}`;
 
   const showSongTools = mod.features.songs;
+  els.appLayout?.classList.toggle("app-layout--single", !showSongTools);
   els.btnToggleThemes?.toggleAttribute("hidden", !mod.features.themes);
   els.btnToggleSongs?.toggleAttribute("hidden", !showSongTools);
   els.mobileBtnThemes?.toggleAttribute("hidden", !mod.features.themes);
   els.mobileBtnSongs?.toggleAttribute("hidden", !showSongTools);
   document.querySelector(".mobile-dock")?.toggleAttribute("hidden", !showSongTools);
+  els.songPanel?.toggleAttribute("hidden", !showSongTools);
+  els.themePanel?.toggleAttribute("hidden", !mod.features.themes);
+
+  if (!showSongTools) {
+    els.songPanel?.replaceChildren();
+    closeSidePanels();
+  } else {
+    els.songPanel?.removeAttribute("hidden");
+  }
+  if (!mod.features.themes) {
+    els.themePanel?.replaceChildren();
+  } else {
+    els.themePanel?.removeAttribute("hidden");
+    ensureThemeGenerator();
+  }
 
   if (els.btnQuick) {
     els.btnQuick.textContent = mod.quickButtonLabel;
@@ -549,7 +582,7 @@ function applyModuleChrome() {
 function renderModulePickerList() {
   if (!els.modulePickerList) return;
   els.modulePickerList.innerHTML = "";
-  MODULE_LIST.forEach((mod) => {
+  getModulesForPicker().forEach((mod) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "module-picker-option";

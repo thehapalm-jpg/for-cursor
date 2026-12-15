@@ -68,10 +68,17 @@ export const MODULE_LIST = [
     quickPanelHeader: "Сохранённые вечера",
     quickDraftNote:
       "Черновик внизу — только для сегодня. Нажми «Сохранить сессию», чтобы убрать в архив и очистить поля.",
-    quickSaveButton: "Сохранить сессию и начать новую",
+    quickSaveButton: "Сохранить вечер и начать новый",
     quickSessionSongLabel: "(без текста)",
   },
 ];
+
+/** Модули на экране выбора (по ссылке ?module=… — только один). */
+export function getModulesForPicker() {
+  const locked = getModuleFromUrl();
+  if (locked) return MODULE_LIST.filter((m) => m.id === locked);
+  return MODULE_LIST;
+}
 
 /** @type {Record<string, (typeof MODULE_LIST)[number]>} */
 export const MODULE_BY_ID = Object.fromEntries(MODULE_LIST.map((m) => [m.id, m]));
